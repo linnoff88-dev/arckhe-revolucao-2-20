@@ -323,6 +323,18 @@
 .rx-tab td:nth-child(5){min-width:84px}
 .rx-tab input,.rx-tab select{width:100%;min-height:40px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--txt);font:inherit}
 .rx-tab .rx-num{max-width:90px}
+@media (max-width:700px){
+ .rx-tab{min-width:0}
+ .rx-tab thead{display:none}
+ .rx-tab,.rx-tab tbody,.rx-tab tr,.rx-tab td{display:block;width:100%}
+ .rx-tab tr{display:grid;grid-template-columns:1fr 1fr;gap:8px;border:1px solid var(--line);border-radius:12px;padding:10px;margin-bottom:10px}
+ .rx-tab td{padding:0;min-width:0!important}
+ .rx-tab td:first-child{grid-column:1/-1}
+ .rx-tab td::before{content:attr(data-label);display:block;font:600 .7rem Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mut);margin-bottom:4px}
+ .rx-tab td:last-child{align-self:end;text-align:right}
+ .rx-tab td:last-child::before{content:none}
+ .rx-tab .rx-num{max-width:none}
+}
 .rx-rm{min-width:40px;min-height:40px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--mut);font-size:1.2rem;cursor:pointer}
 .rx-acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 .rx-dica{margin-top:12px}
@@ -423,7 +435,7 @@
 <tr><th>2 a 3 anos</th><td>efeitos negativos importantes no mercado de trabalho e mais ataques digitais</td><td>Gates</td></tr>
 <tr><th>2 a 8 anos</th><td>o robô humanoide fazendo trabalho físico a baixo custo</td><td>outras pessoas, citadas por Gates</td></tr>
 <tr><th>uns 20 anos</th><td>a transição toda: gente perdendo renda enquanto outros já aproveitam os ganhos</td><td>Gates</td></tr>
-<tr><th>longo prazo</th><td>bens e serviços mais baratos (comida, remédio, informação), se os ganhos chegarem a todo mundo</td><td>Gates</td></tr>
+<tr><th>longo prazo</th><td>casas, comida e saúde mais baratas; ele avisa que “the good stuff does take time” (o lado bom demora)</td><td>Gates</td></tr>
 </tbody>
 </table>
 </div>
@@ -438,7 +450,7 @@
 </ul></div>
 <div class="bloco"><h3>Difícil de medir</h3>
 <ul class="lista">
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Uma poesia boa</strong><span>Patel pergunta a Gates como verificar isso.</span></div></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Uma poesia boa</strong><span>o exemplo é do próprio Gates: não há como medir se é boa.</span></div></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Relação entre pessoas</strong><span>atender quem chega, ensinar, cuidar.</span></div></li>
 </ul></div>
 </div>
@@ -817,7 +829,8 @@
   function opcoes(sel, lista, val){ lista.forEach(function(v){ var o = document.createElement('option'); o.value = v; o.textContent = TX[v] || v; if (v === val) o.selected = true; sel.appendChild(o); }); }
   function linha(t){
     var tr = document.createElement('tr');
-    var td = function(el){ var c = document.createElement('td'); c.appendChild(el); tr.appendChild(c); return el; };
+    var HEAD = [].map.call(document.querySelectorAll('.rx-tab thead th'), function(th){ return th.textContent; });
+    var td = function(el){ var c = document.createElement('td'); c.setAttribute('data-label', HEAD[tr.children.length] || ''); c.appendChild(el); tr.appendChild(c); return el; };
     var nome = td(document.createElement('input')); nome.type = 'text'; nome.value = t.tarefa || ''; nome.placeholder = TX.nome; nome.setAttribute('aria-label', TX.nome); nome.className = 'rx-nome';
     var h = td(document.createElement('input')); h.type = 'number'; h.min = '0'; h.step = '0.5'; h.value = (t.h === undefined ? '' : t.h); h.setAttribute('aria-label', TX.h); h.className = 'rx-num';
     var onde = td(document.createElement('select')); opcoes(onde, ['tela','fisico','pessoa'], t.onde || 'tela');

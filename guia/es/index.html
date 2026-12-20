@@ -323,6 +323,18 @@
 .rx-tab td:nth-child(5){min-width:84px}
 .rx-tab input,.rx-tab select{width:100%;min-height:40px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--txt);font:inherit}
 .rx-tab .rx-num{max-width:90px}
+@media (max-width:700px){
+ .rx-tab{min-width:0}
+ .rx-tab thead{display:none}
+ .rx-tab,.rx-tab tbody,.rx-tab tr,.rx-tab td{display:block;width:100%}
+ .rx-tab tr{display:grid;grid-template-columns:1fr 1fr;gap:8px;border:1px solid var(--line);border-radius:12px;padding:10px;margin-bottom:10px}
+ .rx-tab td{padding:0;min-width:0!important}
+ .rx-tab td:first-child{grid-column:1/-1}
+ .rx-tab td::before{content:attr(data-label);display:block;font:600 .7rem Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mut);margin-bottom:4px}
+ .rx-tab td:last-child{align-self:end;text-align:right}
+ .rx-tab td:last-child::before{content:none}
+ .rx-tab .rx-num{max-width:none}
+}
 .rx-rm{min-width:40px;min-height:40px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--mut);font-size:1.2rem;cursor:pointer}
 .rx-acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 .rx-dica{margin-top:12px}
@@ -405,12 +417,12 @@
 <p class="sub">Fuente: Bill Gates en conversación con Nilay Patel en el podcast Decoder, de The Verge. Los plazos que da Gates son aproximados y pueden superponerse.</p>
 <div class="tres-col">
 <div class="bloco"><p class="rot">Lo que dijo Gates</p>
-<blockquote>“Ya en los próximos dos a tres años se verán efectos negativos importantes”</blockquote>
+<blockquote>“even in the next two to three years, you'll see significant negative effects”</blockquote>
 <p>Gates habla de efectos negativos importantes en el mercado laboral y de ataques digitales en los próximos dos a tres años.</p>
-<blockquote>“Lo que más me preocupa es este período de transición de 20 años, en el que habrá ganadores y perdedores”</blockquote>
-<p>Su mayor preocupación es una transición de 20 años, con ganadores y perdedores. Sobre el plazo, dice: “Elegí esa cifra porque me pareció razonablemente segura”.</p></div>
+<blockquote>“My big concern is this 20-year transition period where you'll have winners and losers”</blockquote>
+<p>Su mayor preocupación es una transición de 20 años, con ganadores y perdedores. Sobre el plazo, dice: “I picked that as a reasonably safe number”, una cifra razonablemente segura.</p></div>
 <div class="bloco"><p class="rot">Lo que citó de otros</p>
-<blockquote>“¿Faltan dos o tres años para que lleguen los robots humanoides, como dicen algunos, o más bien unos ocho años, como dicen otros?”</blockquote>
+<blockquote>“humanoid robots, you know, are those two or three years away, as some would say, or more like eight years away, as other people would say”</blockquote>
 <p>Según algunas de las personas que cita Gates, faltarían 2 o 3 años para que lleguen los robots humanoides. Otras calculan que faltan unos 8.</p></div>
 <div class="bloco nossa"><p class="rot">Nuestra lectura (INEMA)</p>
 <p>Cada plazo pide una respuesta. Para los próximos 2 años, empieza a adaptar las tareas que haces en pantalla y cuyos resultados puedes comprobar. Serán las primeras en cambiar. Si piensas en los próximos 20 años, elige qué quieres seguir haciendo y aprende a usar las máquinas a tu favor.</p>
@@ -423,7 +435,7 @@
 <tr><th>2 a 3 años</th><td>efectos negativos importantes en el mercado laboral y más ataques digitales</td><td>Gates</td></tr>
 <tr><th>2 a 8 años</th><td>robots humanoides que hacen trabajo físico a bajo costo</td><td>otras personas a las que cita Gates</td></tr>
 <tr><th>unos 20 años</th><td>toda la transición, durante la cual algunas personas pierden ingresos mientras otras ya obtienen beneficios</td><td>Gates</td></tr>
-<tr><th>largo plazo</th><td>bienes y servicios más baratos (comida, medicamentos, información), si los beneficios llegan a todos</td><td>Gates</td></tr>
+<tr><th>largo plazo</th><td>vivienda, comida y salud más baratas; él advierte que “the good stuff does take time” (lo bueno tarda)</td><td>Gates</td></tr>
 </tbody>
 </table>
 </div>
@@ -438,7 +450,7 @@
 </ul></div>
 <div class="bloco"><h3>Difícil de medir</h3>
 <ul class="lista">
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Un buen poema</strong><span>Patel le pregunta a Gates cómo comprobar si el poema es bueno.</span></div></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Un buen poema</strong><span>el ejemplo es del propio Gates: no hay cómo medir si es bueno.</span></div></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Trato con otras personas</strong><span>recibir a quien llega, enseñar, cuidar.</span></div></li>
 </ul></div>
 </div>
@@ -820,7 +832,8 @@
   function opcoes(sel, lista, val){ lista.forEach(function(v){ var o = document.createElement('option'); o.value = v; o.textContent = TX[v] || v; if (v === val) o.selected = true; sel.appendChild(o); }); }
   function linha(t){
     var tr = document.createElement('tr');
-    var td = function(el){ var c = document.createElement('td'); c.appendChild(el); tr.appendChild(c); return el; };
+    var HEAD = [].map.call(document.querySelectorAll('.rx-tab thead th'), function(th){ return th.textContent; });
+    var td = function(el){ var c = document.createElement('td'); c.setAttribute('data-label', HEAD[tr.children.length] || ''); c.appendChild(el); tr.appendChild(c); return el; };
     var nome = td(document.createElement('input')); nome.type = 'text'; nome.value = t.tarefa || ''; nome.placeholder = TX.nome; nome.setAttribute('aria-label', TX.nome); nome.className = 'rx-nome';
     var h = td(document.createElement('input')); h.type = 'number'; h.min = '0'; h.step = '0.5'; h.value = (t.h === undefined ? '' : t.h); h.setAttribute('aria-label', TX.h); h.className = 'rx-num';
     var onde = td(document.createElement('select')); opcoes(onde, ['tela','fisico','pessoa'], t.onde || 'tela');

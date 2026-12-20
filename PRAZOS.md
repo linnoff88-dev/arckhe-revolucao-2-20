@@ -26,13 +26,13 @@ Nas palavras dele (trechos da entrevista, em inglês):
 | **2 a 3 anos** | efeitos negativos importantes no mercado de trabalho e aumento dos ataques digitais |
 | **2 a 8 anos** | estimativas que ele **cita de outras pessoas** para o robô humanoide fazer trabalho físico a baixo custo |
 | **uns 20 anos** | ordem de grandeza que ele usa para a transição toda: gente perdendo renda enquanto outros já aproveitam os ganhos |
-| **longo prazo** | bens e serviços mais baratos (comida, remédio, informação) se os ganhos chegarem a todo mundo |
+| **longo prazo** | casas, comida e saúde mais baratas; ele avisa: "the good stuff does take time" (o lado bom demora) |
 
 Outras falas que entram no kit:
 - Ele considera a IA a tecnologia mais perigosa já inventada.
 - Onde dá para **medir o resultado** (atendimento resolvido, programa que passa nos testes, demonstração
   matemática conferida), a máquina aprende com esse retorno e avança primeiro. Onde o resultado é difícil de
-  medir (Patel pergunta: como verificar se uma poesia é boa?), o caminho pode ser outro.
+  medir (o exemplo é do próprio Gates: não há como medir se uma poesia é boa), o caminho pode ser outro.
 - Ele não vê um ponto de dificuldade intelectual em que a máquina necessariamente vai parar.
 - Ele diz que **espera** que a humanidade mantenha o controle, e admite que manter a tecnologia alinhada é uma
   hipótese, não uma garantia.
