@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-revolucao-2-20/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Revolución 2·20 — los plazos de Bill Gates y qué cambia primero en tu trabajo</title>
 <meta name="description" content="Bill Gates habló de 2 a 3 años y de unos 20 años. Haz una radiografía de tus tareas, mira qué cambia primero y sube por la escalera AL1–AL5 hasta la terminal. Gratis.">
 <meta property="og:title" content="Bill Gates dio dos plazos: 2 a 3 años y unos 20 años. Mira qué cambia en tu trabajo.">
-<meta property="og:description" content="Una radiografía de tus tareas y la escalera AL1–AL5 hasta la terminal. Gratis en inema.club.">
-<meta property="og:image" content="https://inematds.github.io/revolucao-2-20/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/revolucao-2-20/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/revolucao-2-20/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/revolucao-2-20/guia/es/">
+<meta property="og:description" content="Una radiografía de tus tareas y la escalera AL1–AL5 hasta la terminal. Gratis en arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-revolucao-2-20/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-revolucao-2-20/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-revolucao-2-20/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-revolucao-2-20/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -365,9 +366,7 @@
   <span class="marca">
     <a class="logo" href="#top">⏳ Revolución 2·20</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Secciones"><a href="#prazos">Los plazos</a><a href="#raiox">Radiografía</a><a href="#jeitos">La escalera</a><a href="#importantes">Preguntas</a><a href="#comecar">En la práctica</a></nav>
   <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
@@ -408,13 +407,13 @@
 </ul>
 <p class="mut">No necesitas saber programar. Puedes hacer la radiografía en esta página y ejecutar el kit completo en tu computadora con Python 3.</p>
 <h2 style="margin-top:44px">Qué es la escalera AL1–AL5</h2>
-<p class="sub">Es una escala de INEMA (proyecto Escada 2028) con cinco escalones de autonomía de la IA. En AL1 haces todo a mano. En AL2, la IA te ayuda y tú decides. En AL3, la IA hace toda la tarea y tú la apruebas. En AL4, solo verificas el resultado. En AL5, la IA se encarga de todo y solo te avisa si algo sale mal. A partir de AL3, todo esto ocurre en la terminal, la ventana de texto donde escribes comandos para la computadora.</p>
+<p class="sub">Es una escala de ARCKHÉ AI (proyecto Escada 2028) con cinco escalones de autonomía de la IA. En AL1 haces todo a mano. En AL2, la IA te ayuda y tú decides. En AL3, la IA hace toda la tarea y tú la apruebas. En AL4, solo verificas el resultado. En AL5, la IA se encarga de todo y solo te avisa si algo sale mal. A partir de AL3, todo esto ocurre en la terminal, la ventana de texto donde escribes comandos para la computadora.</p>
 <p class="analogia"><b>Como en el día a día:</b> aprender a manejar. Primero solo observas (AL1). Luego manejas con el instructor al lado (AL2). Después manejas y el instructor da su visto bueno (AL3). Más adelante, solo verifica la ruta (AL4). En AL5, el auto recorre la ruta por su cuenta y te avisa si necesita ayuda.</p>
 </div></div></section>
 
 <section id="prazos"><div class="wrap">
 <p class="kicker">Los dos plazos</p>
-<h2>Lo que dijo Gates, lo que citó de otros y la lectura del INEMA</h2>
+<h2>Lo que dijo Gates, lo que citó de otros y la lectura del ARCKHÉ AI</h2>
 <p class="sub">Fuente: Bill Gates en conversación con Nilay Patel en el podcast Decoder, de The Verge. Los plazos que da Gates son aproximados y pueden superponerse.</p>
 <div class="tres-col">
 <div class="bloco"><p class="rot">Lo que dijo Gates</p>
@@ -425,9 +424,9 @@
 <div class="bloco"><p class="rot">Lo que citó de otros</p>
 <blockquote>“humanoid robots, you know, are those two or three years away, as some would say, or more like eight years away, as other people would say”</blockquote>
 <p>Según algunas de las personas que cita Gates, faltarían 2 o 3 años para que lleguen los robots humanoides. Otras calculan que faltan unos 8.</p></div>
-<div class="bloco nossa"><p class="rot">Nuestra lectura (INEMA)</p>
+<div class="bloco nossa"><p class="rot">Nuestra lectura (ARCKHÉ AI)</p>
 <p>Cada plazo pide una respuesta. Para los próximos 2 años, empieza a adaptar las tareas que haces en pantalla y cuyos resultados puedes comprobar. Serán las primeras en cambiar. Si piensas en los próximos 20 años, elige qué quieres seguir haciendo y aprende a usar las máquinas a tu favor.</p>
-<p class="mut">Los niveles AL1–AL5 los definió el INEMA. Un “AL6” con robots humanoides es una hipótesis nuestra.</p></div>
+<p class="mut">Los niveles AL1–AL5 los definió el ARCKHÉ AI. Un “AL6” con robots humanoides es una hipótesis nuestra.</p></div>
 </div>
 <div class="tabela-wrap">
 <table class="tabela">
@@ -675,7 +674,7 @@
 <p data-at="4"><span class="pr">$</span> bash escada-terminal/al5-rotina.sh</p>
 <p class="out ok" data-at="5">ok 2026-12-20 00:48:57: relatorio.md gerado e conferido; ninguém precisou ser chamado</p>
 <p data-at="6"><span class="pr">$</span> python3 -m kit agenda --hora 7</p>
-<p class="out" data-at="6">0 7 * * 1 bash ~/revolucao-2-20/escada-terminal/al5-rotina.sh &gt;&gt; ~/revolucao-2-20/rotina.log 2&gt;&amp;1</p>
+<p class="out" data-at="6">0 7 * * 1 bash ~/arckhe-revolucao-2-20/escada-terminal/al5-rotina.sh &gt;&gt; ~/arckhe-revolucao-2-20/rotina.log 2&gt;&amp;1</p>
 </div>
 </div>
 <div class="jl-txt">
@@ -700,7 +699,7 @@
 </tbody>
 </table>
 </div>
-<p class="analogia"><b>Por qué la terminal:</b> ahí trabajan herramientas con agentes como Claude Code y Codex. En la terminal tienen acceso a archivos, comandos, pruebas y una agenda. Si subes la escalera, llegas a la terminal. Si te quedas en el chat, llegas hasta el AL2. Los escalones vienen del proyecto <a href="https://github.com/inematds/futuro2028" target="_blank" rel="noopener">Escada 2028</a>.</p>
+<p class="analogia"><b>Por qué la terminal:</b> ahí trabajan herramientas con agentes como Claude Code y Codex. En la terminal tienen acceso a archivos, comandos, pruebas y una agenda. Si subes la escalera, llegas a la terminal. Si te quedas en el chat, llegas hasta el AL2. Los escalones vienen del proyecto <a href="https://github.com/linnoff88-dev/futuro2028" target="_blank" rel="noopener">Escada 2028</a>.</p>
 </div></section>
 
 <section id="importantes"><div class="wrap">
@@ -795,18 +794,18 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar la instrucción</span></button>
 </div>
-<pre id="pedidoTxt">Lee el repositorio https://github.com/inematds/revolucao-2-20 (el README, el archivo PRAZOS.md y la carpeta escada-terminal). Explícame con palabras sencillas los dos plazos que mencionó Bill Gates en la entrevista con Decoder (The Verge). Distingue lo que dijo él, lo que citó de otras personas y la interpretación de INEMA. No instales ni cambies nada hasta que te diga que sí. Cuando te diga que sí, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que todas pasaron. Luego ejecuta la radiografía del ejemplo. Después, ayúdame a hacer una lista de mis tareas de la semana con el formato del archivo exemplo/tarefas.csv (usa la instrucción de escada-terminal/al2-pedido.md). Ejecuta la radiografía con mi lista y explícame, para cada tarea, la ola, el próximo escalón y el límite seguro. Por último, dime qué ejercicio de la escalera debo hacer primero y guíame, un escalón a la vez.</pre>
+<pre id="pedidoTxt">Lee el repositorio https://github.com/linnoff88-dev/arckhe-revolucao-2-20 (el README, el archivo PRAZOS.md y la carpeta escada-terminal). Explícame con palabras sencillas los dos plazos que mencionó Bill Gates en la entrevista con Decoder (The Verge). Distingue lo que dijo él, lo que citó de otras personas y la interpretación de ARCKHÉ AI. No instales ni cambies nada hasta que te diga que sí. Cuando te diga que sí, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que todas pasaron. Luego ejecuta la radiografía del ejemplo. Después, ayúdame a hacer una lista de mis tareas de la semana con el formato del archivo exemplo/tarefas.csv (usa la instrucción de escada-terminal/al2-pedido.md). Ejecuta la radiografía con mi lista y explícame, para cada tarea, la ola, el próximo escalón y el límite seguro. Por último, dime qué ejercicio de la escalera debo hacer primero y guíame, un escalón a la vez.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <p class="mut" style="margin-top:22px">¿Ya usas la terminal? Son cuatro comandos:</p>
-<pre class="term term-solo"><span class="pr">$</span> git clone https://github.com/inematds/revolucao-2-20 &amp;&amp; cd revolucao-2-20
+<pre class="term term-solo"><span class="pr">$</span> git clone https://github.com/linnoff88-dev/arckhe-revolucao-2-20 &amp;&amp; cd revolucao-2-20
 <span class="pr">$</span> python3 -m kit raiox exemplo/tarefas.csv
 <span class="pr">$</span> python3 -m kit escada --meu AL2
 <span class="pr">$</span> python3 -m unittest discover -s tests      # 26 pruebas</pre>
 <div class="cartoes3">
 <div class="bloco"><h3>¿Solo quieres entenderlo sin instalar nada?</h3><p class="mut">Lee los dos plazos y haz el <a href="#raiox">radiografía de esta página</a>. Usa las mismas reglas que el kit.</p></div>
-<div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">El kit viene en una carpeta con archivos de texto y de Python. Puedes descargarlo sin instalador desde <a href="https://github.com/inematds/revolucao-2-20" target="_blank" rel="noopener">github.com/inematds/revolucao-2-20</a>.</p></div>
-<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos y los archivos están en el <a href="https://github.com/inematds/revolucao-2-20/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armarlo desde cero, consulta el <a href="https://github.com/inematds/revolucao-2-20/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">manual de implementación</a> (en portugués).</p></div>
+<div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">El kit viene en una carpeta con archivos de texto y de Python. Puedes descargarlo sin instalador desde <a href="https://github.com/linnoff88-dev/arckhe-revolucao-2-20" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-revolucao-2-20</a>.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos y los archivos están en el <a href="https://github.com/linnoff88-dev/arckhe-revolucao-2-20/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armarlo desde cero, consulta el <a href="https://github.com/linnoff88-dev/arckhe-revolucao-2-20/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">manual de implementación</a> (en portugués).</p></div>
 </div>
 </div></div></section>
 
@@ -931,25 +930,25 @@
 <details><summary>¿Cuesta algo?</summary><p>El kit es gratis y abierto. Si lo ejecutas con Claude Code o Codex, puedes usar tu suscripción.</p></details>
 <details><summary>¿Mis tareas se envían a algún lado?</summary><p>No. La radiografía funciona en tu navegador y no envía nada. El kit funciona en tu computadora.</p></details>
 <details><summary>¿Esto predice cuándo voy a perder mi trabajo?</summary><p>No. El kit ordena tus tareas según el criterio que usó Gates: lo que se puede comprobar cambia primero. También toma en cuenta los plazos que dio, que son estimaciones. Tú decides qué hacer.</p></details>
-<details><summary>¿De dónde salen los niveles AL1–AL5?</summary><p>Del proyecto Escada 2028 de INEMA. Gates no usa esos niveles. Un nivel AL6 que combine IA y robots humanoides es una hipótesis nuestra.</p></details>
+<details><summary>¿De dónde salen los niveles AL1–AL5?</summary><p>Del proyecto Escada 2028 de ARCKHÉ AI. Gates no usa esos niveles. Un nivel AL6 que combine IA y robots humanoides es una hipótesis nuestra.</p></details>
 <details><summary>¿Qué es la terminal?</summary><p>Es la ventana de texto donde escribes comandos para la computadora. Todas las computadoras tienen una: PowerShell en Windows y Terminal en Mac y Linux. Las IA que trabajan por su cuenta, como Claude Code y Codex, se ejecutan ahí.</p></details>
 </div>
 </div></div></section>
 
 <section class="fecho"><div class="wrap">
 <h2>¿Cuáles de tus tareas cambian primero?</h2>
-<p>El kit Revolución 2·20 es gratis y está disponible en línea en inema.club. Haz la radiografía hoy y sube un escalón esta semana.</p>
+<p>El kit Revolución 2·20 es gratis y está disponible en línea en arckhe. Haz la radiografía hoy y sube un escalón esta semana.</p>
 <div class="cta"><a class="btn" href="#comecar">Ver la instrucción y empezar</a><a class="btn ghost" href="#raiox">Hacer la radiografía</a></div>
-<p class="tresv"><a href="https://github.com/inematds/revolucao-2-20/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir desde cero (guía paso a paso)</a> (en portugués)<a href="https://github.com/inematds/revolucao-2-20" target="_blank" rel="noopener">El kit en GitHub</a><a href="https://github.com/inematds/futuro2028" target="_blank" rel="noopener">Escada 2028</a><a href="https://inematds.github.io/liberdade-de-criar/guia/es/" target="_blank" rel="noopener">Proyecto hermano: Liberdade de criar</a></p>
+<p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-revolucao-2-20/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir desde cero (guía paso a paso)</a> (en portugués)<a href="https://github.com/linnoff88-dev/arckhe-revolucao-2-20" target="_blank" rel="noopener">El kit en GitHub</a><a href="https://github.com/linnoff88-dev/futuro2028" target="_blank" rel="noopener">Escada 2028</a><a href="https://linnoff88-dev.github.io/arckhe-revolucao-2-20/guia/es/" target="_blank" rel="noopener">Proyecto hermano: Liberdade de criar</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Pie de página">
-    <span>Revolución 2·20 · kit de INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/revolucao-2-20" target="_blank" rel="noopener">GitHub</a>
+    <span>Revolución 2·20 · kit de ARCKHÉ AI</span>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-revolucao-2-20" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

@@ -1,18 +1,18 @@
 # revolucao-2-20
 
-[![Revolution 2·20 — Bill Gates’s timelines and what changes first in your work](guia/assets/banner-en.jpg)](https://inematds.github.io/revolucao-2-20/guia/en/)
+[![Revolution 2·20 — Bill Gates’s timelines and what changes first in your work](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-revolucao-2-20/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 English · 🇪🇸 [Español](README.es.md)**
 
 ## What it is
 
-In his Decoder interview with The Verge, Bill Gates gave two timelines. He estimated **2 to 3 years** before major negative effects on the job market and **about 20 years** for the full transition involving AI and robots. This free INEMA kit helps you see what changes first in **your** work and adapt in time. You’ll climb the AL1–AL5 ladder as you learn to use the terminal. At the top, AI does the work, checks the results, and alerts you when it needs your attention.
+In his Decoder interview with The Verge, Bill Gates gave two timelines. He estimated **2 to 3 years** before major negative effects on the job market and **about 20 years** for the full transition involving AI and robots. This free ARCKHÉ AI kit helps you see what changes first in **your** work and adapt in time. You’ll climb the AL1–AL5 ladder as you learn to use the terminal. At the top, AI does the work, checks the results, and alerts you when it needs your attention.
 
 No coding required. Run the ready-made commands with Python 3 and read the results.
 
 ## 📖 User guide
 
-The full guide includes an overview, step-by-step instructions, and a task assessment you can run in your browser. **https://inematds.github.io/revolucao-2-20/guia/en/**
+The full guide includes an overview, step-by-step instructions, and a task assessment you can run in your browser. **https://linnoff88-dev.github.io/arckhe-revolucao-2-20/guia/en/**
 
 ## 🛠️ Build from scratch
 
@@ -45,7 +45,7 @@ Start with an empty folder and build a working kit step by step, with prompts fo
 ## Get started in 1 minute
 
 ```bash
-git clone https://github.com/inematds/revolucao-2-20 && cd revolucao-2-20
+git clone https://github.com/linnoff88-dev/arckhe-revolucao-2-20 && cd revolucao-2-20
 python3 -m kit raiox exemplo/tarefas.csv
 python3 -m kit escada --meu AL2
 python3 -m unittest discover -s tests      # 26 tests
@@ -59,11 +59,11 @@ python3 -m unittest discover -s tests      # 26 tests
 - **Safety limits.** Work that depends on relationships stays at AL2 (AI helps, you do the work). Physical work stays at AL3, and critical tasks involving money, health, contracts, or customer data stay at AL4.
 
 The timelines are estimates from the interview. The AL levels come from the
-[Escada 2028](https://github.com/inematds/futuro2028) ladder. AL6 with humanoid robots is our own hypothesis.
+[Escada 2028](https://github.com/linnoff88-dev/futuro2028) ladder. AL6 with humanoid robots is our own hypothesis.
 
 ## Source
 
 Bill Gates in conversation with Nilay Patel on The Verge’s Decoder. See also our companion project,
-[liberdade-de-criar](https://github.com/inematds/liberdade-de-criar).
+[liberdade-de-criar](https://github.com/linnoff88-dev/liberdade-de-criar).
 
-Find free projects and courses at https://inema.club
+Find free projects and courses at https://arckhe

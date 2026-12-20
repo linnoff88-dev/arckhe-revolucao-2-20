@@ -1,4 +1,4 @@
-"""python3 -m kit <comando> — kit Revolução 2 e 20 (INEMA, grátis).
+"""python3 -m kit <comando> — kit Revolução 2 e 20 (ARCKHÉ AI, grátis).
 
   raiox <tarefas.csv> [--json]   ordena as suas tarefas pelos prazos de Gates e sugere o próximo degrau
   escada [--meu AL2]             os 5 degraus e o que cada um pede do terminal

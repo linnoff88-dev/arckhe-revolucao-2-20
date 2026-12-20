@@ -1,13 +1,13 @@
 # revolucao-2-20
 
-[![Revolución 2·20 — los plazos de Bill Gates y qué cambia primero en tu trabajo](guia/assets/banner-es.jpg)](https://inematds.github.io/revolucao-2-20/guia/es/)
+[![Revolución 2·20 — los plazos de Bill Gates y qué cambia primero en tu trabajo](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-revolucao-2-20/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 Español**
 
 ## Qué es
 
 Bill Gates dio dos plazos en su entrevista con Decoder (The Verge): **2 a 3 años** para que el mercado laboral sufra efectos negativos importantes
-y **unos 20 años** para completar la transición con IA y robots. Con este kit gratuito de INEMA puedes
+y **unos 20 años** para completar la transición con IA y robots. Con este kit gratuito de ARCKHÉ AI puedes
 entender qué cambia primero en TU trabajo y adaptarte a tiempo. Sube los peldaños del AL1 al AL5 hasta llegar a la terminal,
 donde la IA pasa de ayudarte a hacer las tareas, revisar el resultado y avisarte.
 
@@ -15,7 +15,7 @@ Puedes usarlo sin saber programar. Ejecuta los comandos con Python 3 y lee el re
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación y paso a paso, con el diagnóstico que puedes hacer en el navegador): **https://inematds.github.io/revolucao-2-20/guia/es/**
+Guía completa (página de presentación y paso a paso, con el diagnóstico que puedes hacer en el navegador): **https://linnoff88-dev.github.io/arckhe-revolucao-2-20/guia/es/**
 
 ## 🛠️ Construir desde cero
 
@@ -48,7 +48,7 @@ De una carpeta vacía a un kit que funciona, paso a paso, con instrucciones para
 ## Empieza en 1 minuto
 
 ```bash
-git clone https://github.com/inematds/revolucao-2-20 && cd revolucao-2-20
+git clone https://github.com/linnoff88-dev/arckhe-revolucao-2-20 && cd revolucao-2-20
 python3 -m kit raiox exemplo/tarefas.csv
 python3 -m kit escada --meu AL2
 python3 -m unittest discover -s tests      # 26 pruebas
@@ -64,11 +64,11 @@ python3 -m unittest discover -s tests      # 26 pruebas
   dinero, salud, contratos o datos de clientes, en AL4.
 
 Los plazos son estimaciones de la entrevista. Los niveles AL vienen de
-[Escada 2028](https://github.com/inematds/futuro2028). Un posible AL6 con humanoides es una hipótesis del equipo del kit.
+[Escada 2028](https://github.com/linnoff88-dev/futuro2028). Un posible AL6 con humanoides es una hipótesis del equipo del kit.
 
 ## Fuente
 
 Bill Gates en conversación con Nilay Patel en Decoder, de The Verge. Mira también el proyecto
-hermano [liberdade-de-criar](https://github.com/inematds/liberdade-de-criar).
+hermano [liberdade-de-criar](https://github.com/linnoff88-dev/liberdade-de-criar).
 
-Proyectos y cursos gratuitos en https://inema.club
+Proyectos y cursos gratuitos en https://arckhe

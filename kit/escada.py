@@ -38,7 +38,7 @@ DEGRAUS = [
     },
 ]
 
-FONTE = "Degraus do projeto Escada 2028 (inematds/futuro2028). AL6 não existe na escada: é hipótese."
+FONTE = "Degraus do projeto Escada 2028 (linnoff88-dev/futuro2028). AL6 não existe na escada: é hipótese."
 
 
 def degrau(id_):

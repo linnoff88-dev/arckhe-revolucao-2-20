@@ -39,7 +39,7 @@ Outras falas que entram no kit:
 - Ele propôs que algumas profissões (cuidar de crianças, preparar comida, arte, esporte) possam ser escolhidas
   para ficar com pessoas, mesmo que a IA faça melhor.
 
-## A nossa leitura (INEMA, não é de Gates)
+## A nossa leitura (ARCKHÉ AI, não é de Gates)
 
 - Os dois prazos pedem duas respostas diferentes. **Para os 2 anos:** mexer já nas suas tarefas de tela que dão
   para conferir, porque são as primeiras a mudar. **Para os 20 anos:** escolher o que você quer continuar fazendo
@@ -47,6 +47,6 @@ Outras falas que entram no kit:
 - O jeito prático de se ajustar é subir a escada AL1–AL5 (projeto Escada 2028): sair do "a IA me ajuda" para
   "a IA faz, confere e me chama". Do AL3 em diante isso acontece no terminal, com arquivo, comando, conferidor e
   agenda. Por isso o kit ensina o terminal degrau por degrau.
-- Os níveis AL são uma régua do INEMA. Um "AL6" (IA com robôs humanoides) é hipótese nossa, não previsão de Gates.
+- Os níveis AL são uma régua do ARCKHÉ AI. Um "AL6" (IA com robôs humanoides) é hipótese nossa, não previsão de Gates.
 - Nenhum número deste kit diz que você vai perder o emprego. O raio-x ordena as SUAS tarefas pelo critério que
   Gates usou; quem decide o que fazer é você.

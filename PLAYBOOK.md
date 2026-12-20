@@ -1,6 +1,6 @@
 # PLAYBOOK — Revolução 2·20, da pasta vazia ao kit funcionando
 
-**🇧🇷 Português** · [README](README.md) · [Guia](https://inematds.github.io/revolucao-2-20/guia/)
+**🇧🇷 Português** · [README](README.md) · [Guia](https://linnoff88-dev.github.io/arckhe-revolucao-2-20/guia/)
 
 ## 1. O que você vai construir
 
@@ -21,7 +21,7 @@ tarefas.csv ──► kit raiox ──► relatorio.md ──► kit conferir �
 ```
 
 Fonte dos prazos: Bill Gates em conversa com Nilay Patel, Decoder / The Verge (citações literais em `PRAZOS.md`).
-Os degraus AL1–AL5 são do projeto [Escada 2028](https://github.com/inematds/futuro2028); AL6 é hipótese.
+Os degraus AL1–AL5 são do projeto [Escada 2028](https://github.com/linnoff88-dev/futuro2028); AL6 é hipótese.
 
 ## 2. Antes de começar
 
@@ -65,7 +65,7 @@ revolucao-2-20/
 - **Quem:** 🧠 você.
 ```bash
 mkdir -p revolucao-2-20/{kit,exemplo,escada-terminal,tests} && cd revolucao-2-20 && git init
-printf '"""Kit Revolução 2 e 20 — INEMA (grátis, inema.club)."""\n__version__ = "1.0.0"\n' > kit/__init__.py
+printf '"""Kit Revolução 2 e 20 — ARCKHÉ AI (grátis, arckhe)."""\n__version__ = "1.0.0"\n' > kit/__init__.py
 ```
 - **Conferência:** `python3 -c "import kit; print(kit.__version__)"` → `1.0.0`
 
@@ -74,7 +74,7 @@ printf '"""Kit Revolução 2 e 20 — INEMA (grátis, inema.club)."""\n__version
 - **Quem:** 🧠 você (a partir da entrevista; nada de números de terceiros).
 - **Arquivo:** `PRAZOS.md` (52 linhas, no repo). O que importa: as 4 citações literais em inglês com tradução,
   a tabela de horizontes (2 a 3 anos · 2 a 8 anos citados de outros · uns 20 anos · longo prazo) e a seção
-  "A nossa leitura (INEMA, não é de Gates)".
+  "A nossa leitura (ARCKHÉ AI, não é de Gates)".
 - **Conferência:** `grep -c '^>' PRAZOS.md` → pelo menos 4 linhas de citação.
 
 ### Passo 3 — o exemplo (`exemplo/tarefas.csv`)
@@ -228,4 +228,4 @@ python3 -m kit agenda --hora 7      # mostra as duas opções; não instala nada
 - Mesma escada, outra tarefa: qualquer trabalho que você consiga escrever como "entra X, sai Y, confere Z" sobe do
   AL3 ao AL5 com o mesmo molde (comando → conferidor → agenda).
 
-Grátis no [inema.club](https://inema.club).
+Grátis no [arckhe](https://arckhe).
