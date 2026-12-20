@@ -1,0 +1,10 @@
+tarefa,horas_semana,onde,conferivel,degrau,critica
+Responder e-mails de clientes,6,tela,parcial,AL2,nao
+Montar o relatório de vendas da semana,4,tela,sim,AL1,nao
+Conciliar o extrato com as notas,3,tela,sim,AL1,sim
+Agendar visitas e confirmar horários,3,tela,sim,AL2,nao
+Escrever posts para as redes,2,tela,nao,AL2,nao
+Organizar o estoque na prateleira,5,fisico,sim,AL1,nao
+Entregar pedidos na região,6,fisico,parcial,AL1,nao
+Atender cliente que chega na loja,8,pessoa,nao,AL1,nao
+Treinar a pessoa nova da equipe,2,pessoa,nao,AL1,nao

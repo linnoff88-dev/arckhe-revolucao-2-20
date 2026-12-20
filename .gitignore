@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+relatorio.md
+ALERTA.txt
+rotina-*.txt
+rotina.log
+minhas-tarefas.csv
