@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revolution 2·20 — Bill Gates’s timelines and what changes first in your work</title>
+<meta name="description" content="Bill Gates talked about 2 to 3 years and about 20 years. Assess your tasks, see what changes first, and climb the AL1–AL5 ladder to the terminal. Free.">
+<meta property="og:title" content="Bill Gates gave two timelines: 2 to 3 years and about 20 years. See what changes in your work.">
+<meta property="og:description" content="Assess your tasks and climb the AL1–AL5 ladder to the terminal. Free at inema.club.">
+<meta property="og:image" content="https://inematds.github.io/revolucao-2-20/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/revolucao-2-20/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/revolucao-2-20/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/revolucao-2-20/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
+
+/* só as cenas e o raio-x deste guia */
+.credito{font:500 .78rem Inter,sans-serif;color:var(--mut);padding:8px 12px;background:var(--card)}
+.tres-col{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
+.tres-col .rot{font:800 .8rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--amb-t);margin-bottom:10px}
+.tres-col blockquote{margin:0 0 8px;padding:8px 12px;border-left:3px solid var(--fill);font-style:italic;font-size:.95rem}
+.tres-col p + blockquote{margin-top:14px}
+.tres-col .nossa{border-style:dashed}
+.h3-sec{font-size:clamp(1.25rem,2.4vw,1.6rem);font-weight:800;margin-top:48px}
+#prazos .tabela-wrap{margin-top:28px}
+.term{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:500 .8rem/1.55 "JetBrains Mono",ui-monospace,monospace;overflow-x:auto;margin-top:8px}
+.term p{white-space:pre-wrap;overflow-wrap:anywhere}
+.term .pr{color:var(--amb-t);margin-right:.5em}
+.term .out{color:var(--mut)}
+.term .ok{color:var(--ok)} .term .bad{color:var(--bad)} .term .cmt{color:var(--mut);font-style:italic}
+.term-solo{margin-top:10px;white-space:pre-wrap;font-size:.85rem}
+.pasta,.selo,.arq{margin-top:10px;font:600 .85rem Sora,sans-serif;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.pasta em{font:400 .8rem Inter,sans-serif;color:var(--mut);font-style:normal}
+.chat{background:var(--card);border:1px solid var(--line);border-radius:14px 14px 14px 4px;padding:10px 12px;font-size:.88rem;max-width:30em}
+.seta{margin:8px 0 0;font:600 .8rem Sora,sans-serif;color:var(--amb-t)}
+.arq{display:inline-flex;border:1px solid var(--fill);border-radius:8px;padding:.3em .7em}
+.semanas{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.semanas span{font:600 .75rem Sora,sans-serif;border:1px solid var(--dash);border-radius:999px;padding:.3em .7em}
+.barras{display:grid;gap:8px;margin-top:12px}
+.bar{display:grid;grid-template-columns:110px minmax(0,1fr) 80px;gap:8px;align-items:center;font-size:.8rem}
+.bar .trilho,.rx-trilho{height:14px;border-radius:999px;background:var(--card);border:1px solid var(--line);overflow:hidden}
+.bar i,.rx-trilho i{display:block;height:100%;width:0;background:var(--fill);border-radius:999px;transition:width .6s}
+.bar.on i{width:var(--w)}
+.bar b{font:700 .8rem Sora,sans-serif;text-align:right}
+.regras{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.regras li{font:600 .78rem Sora,sans-serif;border:1px solid var(--line);border-radius:8px;padding:.4em .6em;background:var(--card)}
+.regras li.on{border-color:var(--ok);color:var(--ok)}
+.semana-l{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.dia{border:1px solid var(--line);border-radius:10px;padding:8px;background:var(--card);display:flex;flex-direction:column;gap:4px}
+.dia b{font:800 .8rem Sora,sans-serif}.dia span{font-size:.75rem;color:var(--mut)}
+.dia.alerta.on{border-color:var(--bad);background:var(--badbg)}.dia.alerta.on span{color:var(--bad)}
+.rx{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.rx-wrap{overflow-x:auto;position:relative}
+.rx-tab{border-collapse:collapse;width:100%;min-width:760px;font-size:.9rem}
+.rx-tab th{font:600 .75rem Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mut);text-align:left;padding:6px 4px}
+.rx-tab td{padding:4px}
+.rx-tab td:first-child{min-width:230px}
+.rx-tab td:nth-child(5){min-width:84px}
+.rx-tab input,.rx-tab select{width:100%;min-height:40px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--txt);font:inherit}
+.rx-tab .rx-num{max-width:90px}
+.rx-rm{min-width:40px;min-height:40px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--mut);font-size:1.2rem;cursor:pointer}
+.rx-acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.rx-dica{margin-top:12px}
+.rx-saida{margin-top:22px;border-top:1px solid var(--line);padding-top:18px}
+.rx-saida h3{font-size:1.15rem;font-weight:800;margin:18px 0 10px}
+.rx-saida h3:first-child{margin-top:0}
+.rx-saida.vazio > *{display:none}
+.rx-saida.vazio::before{content:attr(data-vazio);color:var(--bad)}
+.rx-ondas{display:grid;gap:12px}
+.rx-onda{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 150px;gap:12px;align-items:center}
+.rx-onda p b{display:block;font:800 .95rem Sora,sans-serif}
+.rx-onda p span{font-size:.82rem;color:var(--mut)}
+.rx-onda .rx-trilho{height:18px}
+.rx-h{font:800 1rem Sora,sans-serif;color:var(--amb-t);text-align:right}
+.rx-man{margin-top:14px}
+.rx-res-wrap{margin-top:0}
+.rx-res-wrap .tabela{min-width:640px}
+.rx-res-wrap tbody th{white-space:normal}
+.rx-plano{margin:0;padding-left:1.3em;display:grid;gap:8px}
+.q-duas .q-img img{aspect-ratio:3/2}
+@media (max-width:900px){.tres-col{grid-template-columns:1fr}.rx-onda{grid-template-columns:1fr;gap:6px}.rx-h{text-align:left}}
+@media (max-width:480px){.bar{grid-template-columns:90px minmax(0,1fr) 70px}.regras{grid-template-columns:1fr}.semana-l{grid-template-columns:1fr}.rx{padding:12px}}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">⏳ Revolution 2·20</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Sections"><a href="#prazos">The timelines</a><a href="#raiox">Task assessment</a><a href="#jeitos">The ladder</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a></nav>
+  <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="h-top">
+<h1>
+<span class="marcao"><span class="nm">Revolution 2·20</span> <span class="esp">Bill Gates’s timelines for AI and robots</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">Gates gave two timelines:</span> <span class="l">2–3 years and about 20.</span> <span class="l"><em>See what changes first.</em></span></span>
+</h1>
+<p class="lead">In his interview on Decoder (The Verge), Gates said AI could have major negative effects on jobs in as little as 2 to 3 years. He also said the transition to AI and robots could take about 20 years. This free kit shows which of your tasks are likely to change first and how you can adapt. You’ll work your way up to the terminal, where the AI does the work, checks it, and lets you know when it needs you.</p>
+</div>
+<figure class="f2"><img alt="Banner showing two timelines, 2 and 20, and asking what changes first in your work" height="788" src="../assets/banner-en.jpg" width="1400"/></figure>
+<div class="h-bot">
+<div class="cta">
+<a class="btn" href="#comecar">Copy the prompt and get started</a>
+<a class="btn ghost" href="#raiox">Run the task check now</a>
+</div>
+<ul class="fatos">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>It’s free. The task check runs right on this page and sends nothing.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>We quote Gates and link to the source. We share our own take separately.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>In the store example, tasks that could change first account for 16 of the 39 hours in the workweek.</span></li>
+</ul>
+</div>
+<figure class="f1"><img alt="Bill Gates talking with Nilay Patel in the Decoder studio" height="619" src="../assets/hero.jpg" width="1100"/><figcaption class="credito">Bill Gates and Nilay Patel · Decoder / The Verge</figcaption></figure>
+</div></header>
+
+<main>
+
+<section id="resumo"><div class="wrap"><div class="col">
+<p class="kicker">In one sentence</p>
+<p class="frase"><strong>You want to know what will change first in your work and what you can do before it happens.</strong> This free kit gives you three things:</p>
+<ul class="tres-j">
+<li>Gates’s two timelines, with a clear breakdown of what he said, what he quoted from others, and how we interpret it;</li>
+<li>a task assessment that shows which wave each task is in, the next step, the highest safe level of autonomy, and a 90-day plan;</li>
+<li>five short exercises, one for each step on the ladder, from running your first command to setting up a routine that runs on its own.</li>
+</ul>
+<p class="mut">You don’t need to know how to code. The task assessment runs on this page. The full kit runs on your computer with Python 3.</p>
+<h2 style="margin-top:44px">What is the AL1–AL5 ladder?</h2>
+<p class="sub">INEMA’s Escada 2028 project defines five levels of AI autonomy. At AL1, you do everything by hand. At AL2, the AI helps and you decide. At AL3, the AI does the whole task and you approve the result. At AL4, you just check the result. At AL5, the AI handles the task and only alerts you if something goes wrong. Starting at AL3, you work in the terminal, a text window where you type commands for your computer.</p>
+<p class="analogia"><b>Like in everyday life:</b> learning to drive. First, you watch (AL1). Then you drive with an instructor beside you (AL2). Next, you drive and the instructor signs off (AL3). After that, the instructor just checks your route (AL4). At AL5, the car drives itself and alerts you if it needs you.</p>
+</div></div></section>
+
+<section id="prazos"><div class="wrap">
+<p class="kicker">The two time frames</p>
+<h2>What Gates said, what he heard from others, and how we see it</h2>
+<p class="sub">Source: Bill Gates in conversation with Nilay Patel on The Verge’s Decoder podcast. Gates gives rough estimates, and the time frames may overlap.</p>
+<div class="tres-col">
+<div class="bloco"><p class="rot">What Gates said</p>
+<blockquote>“even in the next two to three years, you'll see significant negative effects”</blockquote>
+<p>Serious harm could come in the next two to three years. He talks about the job market and cyberattacks.</p>
+<blockquote>“My big concern is this 20-year transition period where you'll have winners and losers”</blockquote>
+<p>His biggest concern is a 20-year transition with winners and losers. He explains his choice of time frame: “I picked that as a reasonably safe number”.</p></div>
+<div class="bloco"><p class="rot">What he heard from others</p>
+<blockquote>“humanoid robots, you know, are those two or three years away, as some would say, or more like eight years away, as other people would say”</blockquote>
+<p>Some people think humanoid robots are 2 or 3 years away. Others think it’s closer to 8. Gates is sharing estimates he’s heard from others.</p></div>
+<div class="bloco nossa"><p class="rot">How we see it (INEMA)</p>
+<p>Two time frames call for two responses. Over the next 2 years, start rethinking the tasks you do on a computer whose results are easy to check. They’ll change first. Looking ahead 20 years, choose what you want to keep doing and learn to operate the machines so you can work with them.</p>
+<p class="mut">INEMA created the AL1–AL5 levels. A possible “AL6” with humanoid robots is our own idea.</p></div>
+</div>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th>Time frame</th><th>What he describes</th><th>Who says it</th></tr></thead>
+<tbody>
+<tr><th>2 to 3 years</th><td>serious harm to the job market and more cyberattacks</td><td>Gates</td></tr>
+<tr><th>2 to 8 years</th><td>humanoid robots doing physical work at low cost</td><td>others, as quoted by Gates</td></tr>
+<tr><th>about 20 years</th><td>the full transition, with some people losing income while others already see the benefits</td><td>Gates</td></tr>
+<tr><th>long term</th><td>lower costs for goods and services like food, medicine, and information, if everyone shares in the gains</td><td>Gates</td></tr>
+</tbody>
+</table>
+</div>
+<h3 class="h3-sec">Gates’s rule of thumb: Tasks with results you can check change first</h3>
+<p class="sub">When you can measure how good a result is, the machine can learn from that feedback and improve sooner. Tasks with results that are hard to measure may change in different ways. The assessment uses this rule to rank your tasks.</p>
+<div class="duas">
+<div class="bloco"><h3>Easy to measure</h3>
+<ul class="lista sim">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>A resolved customer support request</strong><span>Did the customer get an answer?</span></div></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>A program that passes its tests</strong><span>The tests show whether it worked.</span></div></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>A verified math proof</strong><span>A person or a machine checks each step.</span></div></li>
+</ul></div>
+<div class="bloco"><h3>Hard to measure</h3>
+<ul class="lista">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>A good poem</strong><span>Patel asks Gates how you can tell.</span></div></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Working with people</strong><span>Welcoming visitors, teaching, and caring for others.</span></div></li>
+</ul></div>
+</div>
+</div></section>
+
+<section id="quem"><div class="wrap">
+<p class="kicker">Who it is for</p>
+<h2>This is for you if…</h2>
+<div class="publicos">
+<article class="pub"><img alt="Laptop on an office desk with a spreadsheet and email on the screen" class="quem-img" height="507" loading="lazy" src="../assets/quem-tela.jpg" width="760"/>
+<h3>You spend hours in front of a screen</h3>
+<p>Client emails, reports, spreadsheets, scheduling. This work is easy to check, so it’s the first to change.</p>
+<p class="usa"><b>Use:</b> the assessment and the ladder up to AL5</p></article>
+<article class="pub"><img alt="Stockroom shelf with boxes and a cart holding an order ready for delivery" class="quem-img" height="507" loading="lazy" src="../assets/quem-fisico.jpg" width="760"/>
+<h3>You spend part of your day working with your hands</h3>
+<p>Stocking shelves, making deliveries, working construction, cooking. That takes affordable humanoid robots, and they aren’t here yet. The AI can make a plan for you to approve.</p>
+<p class="usa"><b>Use:</b> the assessment and the AL3 limit</p></article>
+<article class="pub"><img alt="Unattended counter in a small shop with coffee cups and a card reader" class="quem-img" height="507" loading="lazy" src="../assets/quem-pessoas.jpg" width="760"/>
+<h3>You help and care for people</h3>
+<p>Helping people who walk in, training your team, caring for others. The results are hard to measure. The AI can help, but you do the work.</p>
+<p class="usa"><b>Use:</b> the AL2 limit and the AI as an assistant</p></article>
+</div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+<figure class="largo topo-sec"><img alt="Banner: The 2 and 20 Revolution, Bill Gates's timelines, and what changes first in your work" height="788" loading="lazy" src="../assets/banner-grade-en.jpg" width="1400"/></figure>
+<hr class="risco"/>
+<p class="kicker">How it works</p>
+<h2>Find the next level for the work you do in 4 steps</h2>
+<p class="sub">You do steps 1 and 4. The assessment handles the two in between in less than a second.</p>
+<div class="passos">
+<article class="passo">
+<header><span class="n">1</span><h3>You list your weekly tasks</h3></header>
+<div class="quem"><span class="tag">You</span><p>List each task and how many hours a week it takes. Say whether you do it on a screen, by hand, or with people. Note whether you can check the result, what level you're at, and whether the task is critical (money, health, contracts, or customer data).</p></div>
+<div class="quem"><span class="tag ia">The AI</span><p>If you're unsure how to classify a task, use the ready-to-use prompt in the kit to have the AI help you fill out the list.</p></div>
+<p class="porque"><span>Why</span> The assessment looks at what you actually do each week. A list of “jobs that will disappear” only tells you about job titles.</p>
+</article>
+<article class="passo">
+<header><span class="n">2</span><h3>The assessment sorts tasks into waves</h3></header>
+<div class="quem"><span class="tag prog">The program</span><p>Screen-based tasks with results you can check go in the first wave (2 to 3 years). Hands-on tasks go in the physical wave, when humanoid robots become affordable. Tasks that are hard to measure or depend on relationships go in the longer transition (up to about 20 years).</p></div>
+<p class="porque"><span>Why</span> Gates used this rule: machines learn faster when you can measure the result.</p>
+</article>
+<article class="passo">
+<header><span class="n">3</span><h3>It shows your next level and how far you can safely go</h3></header>
+<div class="quem"><span class="tag prog">The program</span><p>For each task, it shows your current level, the next level, and the highest safe level. You also get a 90-day plan for the 3 tasks in the first wave that take up the most time.</p></div>
+<p class="porque"><span>Why</span> Moving up one level at a time on the tasks that will change first is something you can fit into a normal week.</p>
+</article>
+<article class="passo">
+<header><span class="n">4</span><h3>You work your way up to using the terminal</h3></header>
+<div class="quem"><span class="tag">You</span><p>Do one exercise at each level. At AL3, one command does the whole task. At AL4, an automated check shows you what failed. At AL5, the routine runs on its own.</p></div>
+<div class="quem"><span class="tag prog">The program</span><p>At AL5, the routine runs every week. If it passes, it stays quiet. If it fails, you get an alert.</p></div>
+<p class="porque"><span>Why</span> This takes the AI beyond chat replies. It can do the work, check the results, and alert you when it needs your attention.</p>
+</article>
+</div>
+</div></section>
+
+<section id="raiox"><div class="wrap">
+<p class="kicker">Task review</p>
+<h2>See which of your tasks could change</h2>
+<p class="sub">The list shows a typical week at a fictional small store. Replace the examples with your own tasks and click “Fazer o raio-x”. Everything runs in your browser, so your data stays there.</p>
+<div class="rx" id="rx">
+<div class="rx-wrap">
+<table class="rx-tab">
+<thead><tr><th>Task</th><th>Hours per week</th><th>Where it happens</th><th>Can you check it?</th><th>Current level</th><th>High stakes?</th><th><span class="vh">Remove</span></th></tr></thead>
+<tbody id="rx-linhas"></tbody>
+</table>
+</div>
+<div class="rx-acoes">
+<button class="btn" id="rx-ir" type="button">“Fazer o raio-x”</button>
+<button class="btn ghost" id="rx-mais" type="button">“+ Tarefa”</button>
+<button class="btn ghost" id="rx-ex" type="button">“Voltar ao exemplo”</button>
+</div>
+<p class="mut rx-dica">A task is high stakes if it involves money, health, a contract, or customer data. Levels: AL1 you do it manually · AL2 you do it with AI help · AL3 the AI does it and you approve it · AL4 you only check the results · AL5 the AI handles it and alerts you when needed.</p>
+<div class="rx-saida" id="rx-saida" aria-live="polite">
+<h3>Your hours by wave</h3>
+<div class="rx-ondas">
+<div class="rx-onda" data-onda="primeira"><p><b>first wave</b><span>over the next 2 to 3 years</span></p><div class="rx-trilho"><i></i></div><p class="rx-h"></p></div>
+<div class="rx-onda" data-onda="fisica"><p><b>physical wave</b><span>when affordable humanoid robots arrive (Gates cited estimates of 2 to 8 years)</span></p><div class="rx-trilho"><i></i></div><p class="rx-h"></p></div>
+<div class="rx-onda" data-onda="longa"><p><b>long-term transition</b><span>up to about 20 years (Gates’s rough estimate for the full transition)</span></p><div class="rx-trilho"><i></i></div><p class="rx-h"></p></div>
+</div>
+<p class="rx-man">Hours you still spend on first-wave tasks manually or with AI help (AL1/AL2): <b id="rx-man"></b></p>
+<h3>Task by task</h3>
+<div class="tabela-wrap rx-res-wrap">
+<table class="tabela">
+<thead><tr><th>Task</th><th>hr/wk</th><th>Wave</th><th>Current level</th><th>Next level</th><th>Highest safe level</th></tr></thead>
+<tbody id="rx-res"></tbody>
+</table>
+</div>
+<h3>Your plan for the next 90 days</h3>
+<ol class="rx-plano" id="rx-plano"></ol>
+</div>
+<div hidden id="rx-txt">
+<span data-k="primeira">first wave</span><span data-k="fisica">physical wave</span><span data-k="longa">long-term transition</span>
+<span data-k="pAL2">Use AI to help with the task next time. Save the prompt that worked in a file</span>
+<span data-k="pAL3">Turn the prompt into a checklist that spells out what goes in, what should come out, and what counts as a good result. Let the AI do the whole task and approve the result</span>
+<span data-k="pAL4">Once you’ve approved about 10 results without needing to fix anything, set up an automatic check and review only the issues it flags</span>
+<span data-k="pAL5">Schedule the task to run automatically. Write down when it should stop and alert you</span>
+<span data-k="nenhum">You have no first-wave tasks ready for the next level. Check the tasks in the physical wave and the long-term transition.</span>
+<span data-k="semtarefa">Enter a name for at least one task.</span>
+<span data-k="h">hr/wk</span><span data-k="nome">Task name</span><span data-k="remover">Remove this task</span>
+<span data-k="tela">on screen</span><span data-k="fisico">hands-on</span><span data-k="pessoa">with people</span>
+<span data-k="sim">yes</span><span data-k="parcial">partly</span><span data-k="nao">no</span>
+</div>
+<ul hidden id="rx-exemplo">
+<li data-h="6" data-onde="tela" data-conf="parcial" data-deg="AL2" data-crit="nao">Reply to customer emails</li>
+<li data-h="4" data-onde="tela" data-conf="sim" data-deg="AL1" data-crit="nao">Put together the weekly sales report</li>
+<li data-h="3" data-onde="tela" data-conf="sim" data-deg="AL1" data-crit="sim">Match bank transactions to receipts</li>
+<li data-h="3" data-onde="tela" data-conf="sim" data-deg="AL2" data-crit="nao">Schedule visits and confirm times</li>
+<li data-h="2" data-onde="tela" data-conf="nao" data-deg="AL2" data-crit="nao">Write social media posts</li>
+<li data-h="5" data-onde="fisico" data-conf="sim" data-deg="AL1" data-crit="nao">Organize stock on the shelves</li>
+<li data-h="6" data-onde="fisico" data-conf="parcial" data-deg="AL1" data-crit="nao">Deliver orders in the area</li>
+<li data-h="8" data-onde="pessoa" data-conf="nao" data-deg="AL1" data-crit="nao">Help customers who come into the store</li>
+<li data-h="2" data-onde="pessoa" data-conf="nao" data-deg="AL1" data-crit="nao">Train a new team member</li>
+</ul>
+</div>
+<p class="analogia"><b>How to read your results</b> The wave shows when a task is likely to change. The highest safe level shows how much of the task you can safely hand over to the AI. Tasks that involve interacting with people stop at AL2. Physical work stops at AL3, and high-stakes tasks stop at AL4. Other tasks can go up to AL5. The task review uses rough estimates from the interview to sort your tasks by when they might change.</p>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+<p class="kicker">The 5 steps</p>
+<h2>Why climbing the ladder takes you to the terminal</h2>
+<p class="sub">In chat, you can get as far as AL2. From AL3 on, the AI needs things the chat window can’t keep track of on its own. It needs a file with instructions, a command that handles the whole task, a checker, and a schedule. Each screen below shows the exercise for that step, with the command and the kit’s actual output from December 20, 2026. The kit itself prints in Portuguese.</p>
+<div class="jeitos-l">
+
+<article class="jeito-l">
+<div class="scan" data-cena="5" data-ms="900"><div class="ctl"><span>AL1 · find your files</span><button data-btn="" type="button">Pause</button></div>
+<div class="term">
+<p data-at="1"><span class="pr">$</span> ls exemplo/</p>
+<p class="out" data-at="2">tarefas.csv</p>
+<p data-at="3"><span class="pr">$</span> cat exemplo/tarefas.csv</p>
+<p class="out" data-at="4">tarefa,horas_semana,onde,conferivel,degrau,critica</p>
+<p class="out" data-at="5">Responder e-mails de clientes,6,tela,parcial,AL2,nao<br/>Montar o relatório de vendas da semana,4,tela,sim,AL1,nao<br/>…</p>
+</div>
+<div class="pasta" data-at="5"><span class="ico">📁</span> exemplo <span class="ico">›</span> <span class="ico">📄</span> tarefas.csv <em>in a folder you control</em></div>
+</div>
+<div class="jl-txt">
+<p class="num">Step 1 · AL1</p>
+<h3>Manual — you do everything by hand</h3>
+<p class="bom">So you know where to find your files.</p>
+<p>The first exercise is to open the terminal and look inside the kit’s folder. In chat, a file gets buried in the conversation history. Here, it stays in a folder you control. The AI can open it when you give it permission.</p>
+<p class="analogia"><b>Like in everyday life:</b> you organize the drawer before asking for help. The person helping you needs to know where things are.</p>
+<ul class="chips"><li>2 commands, ls and cat</li><li>In your folder</li></ul>
+</div>
+</article>
+
+<article class="jeito-l">
+<div class="scan" data-cena="5" data-ms="900"><div class="ctl"><span>AL2 · save the prompt as a file</span><button data-btn="" type="button">Pause</button></div>
+<div class="chat" data-at="1">“For each task, tell me where I do it, whether I can check the result, which step I’m on, and whether the task is critical…”</div>
+<p class="seta" data-at="2">↓ Save it once</p>
+<div class="arq" data-at="2"><span class="ico">📄</span> al2-pedido.md</div>
+<div class="semanas"><span data-at="3">Week 1 · use it</span><span data-at="4">Week 2 · reuse it</span><span data-at="5">Week 3 · reuse it</span></div>
+<div class="term">
+<p data-at="3"><span class="pr">$</span> cat escada-terminal/al2-pedido.md</p>
+<p class="out" data-at="4">Você vai me ajudar a preparar o meu trabalho para os próximos anos.</p>
+</div>
+</div>
+<div class="jl-txt">
+<p class="num">Step 2 · AL2</p>
+<h3>Assisted — the AI helps, you decide</h3>
+<p class="bom">So you can reuse the same prompt every week.</p>
+<p>The kit comes with a ready-to-use prompt. Paste it into your AI chat (ChatGPT, Claude, or Gemini) along with your tasks. The AI returns the list in the format the assessment needs. Save the response as minhas-tarefas.csv. The prompt is now in a file you can reuse next week.</p>
+<p class="analogia"><b>Like in everyday life:</b> you write the recipe in a notebook so you can look it up every time you cook.</p>
+<ul class="chips"><li>Saved prompt</li><li>In chat</li></ul>
+</div>
+</article>
+
+<article class="jeito-l">
+<div class="scan" data-cena="5" data-ms="900"><div class="ctl"><span>AL3 · one command does the whole task</span><button data-btn="" type="button">Pause</button></div>
+<div class="term">
+<p data-at="1"><span class="pr">$</span> python3 -m kit raiox exemplo/tarefas.csv &gt; relatorio.md</p>
+</div>
+<div class="barras">
+<div class="bar" data-at="2"><span>first wave</span><div class="trilho"><i style="--w:41%"></i></div><b>16 h · 41%</b></div>
+<div class="bar" data-at="3"><span>physical wave</span><div class="trilho"><i style="--w:28%"></i></div><b>11 h · 28%</b></div>
+<div class="bar" data-at="4"><span>long transition</span><div class="trilho"><i style="--w:31%"></i></div><b>12 h · 31%</b></div>
+</div>
+<p class="selo" data-at="5"><span class="ico">📄</span> relatorio.md is ready · you read and approve it</p>
+</div>
+<div class="jl-txt">
+<p class="num">Step 3 · AL3</p>
+<h3>The AI does the whole task, you approve the result</h3>
+<p class="bom">So one command can take the place of ten steps in chat.</p>
+<p>The instructions are now a command that reads your list and creates a report. The report includes the hours for each wave, a table that breaks down each task, and a 90-day plan. You read and approve it. At this step, the task needs two files. One holds the input and the other holds the output.</p>
+<p class="analogia"><b>Like in everyday life:</b> you pick the right cycle on the washing machine and check the clothes when it’s done. The machine does the washing.</p>
+<ul class="chips"><li>Input file · tarefas.csv</li><li>Output file · relatorio.md</li><li>In the terminal</li></ul>
+</div>
+</article>
+
+<article class="jeito-l">
+<div class="scan" data-cena="7" data-ms="850"><div class="ctl"><span>AL4 · the checker shows what went wrong</span><button data-btn="" type="button">Pause</button></div>
+<div class="term">
+<p data-at="1"><span class="pr">$</span> python3 -m kit conferir relatorio.md</p>
+</div>
+<ul class="regras">
+<li data-at="2">✓ assessment marker</li><li data-at="2">✓ hours for each wave</li><li data-at="3">✓ table with each task</li><li data-at="3">✓ 90-day plan</li><li data-at="4">✓ “these are estimates” note</li>
+</ul>
+<div class="term">
+<p class="out ok" data-at="5">APROVADO: o relatório passou nas 5 regras. Você não precisa reler tudo.</p>
+<p class="cmt" data-at="6"># I deleted the plan and ran it again</p>
+<p class="out bad" data-at="7">REPROVADO — olhe só isto:<br/>  - falta o plano dos 90 dias</p>
+</div>
+</div>
+<div class="jl-txt">
+<p class="num">Step 4 · AL4</p>
+<h3>Verification — you check the result</h3>
+<p class="bom">So you can focus on what went wrong.</p>
+<p>This is Gates’s rule in practice. If you can check the result, you can hand the task over to a machine. The checker tests the report against 5 rules and flags anything missing. Critical tasks involving money, health, contracts, or customer data stop at this step. The AI does the work, and you check it.</p>
+<p class="analogia"><b>Like in everyday life:</b> with a spell-checker, you just look at the words it underlines.</p>
+<ul class="chips"><li>5 rules</li><li>Final step for critical tasks</li><li>In the terminal</li></ul>
+</div>
+</article>
+
+<article class="jeito-l">
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>AL5 · the routine runs without you</span><button data-btn="" type="button">Pause</button></div>
+<div class="semana-l">
+<div class="dia" data-at="1"><b>Mon 07:00</b><span>ran · passed · no alert</span></div>
+<div class="dia" data-at="2"><b>Mon 07:00</b><span>ran · passed · no alert</span></div>
+<div class="dia alerta" data-at="3"><b>Mon 07:00</b><span>failed · ALERTA.txt alerts you</span></div>
+</div>
+<div class="term">
+<p data-at="4"><span class="pr">$</span> bash escada-terminal/al5-rotina.sh</p>
+<p class="out ok" data-at="5">ok 2026-12-20 00:48:57: relatorio.md gerado e conferido; ninguém precisou ser chamado</p>
+<p data-at="6"><span class="pr">$</span> python3 -m kit agenda --hora 7</p>
+<p class="out" data-at="6">0 7 * * 1 bash ~/revolucao-2-20/escada-terminal/al5-rotina.sh &gt;&gt; ~/revolucao-2-20/rotina.log 2&gt;&amp;1</p>
+</div>
+</div>
+<div class="jl-txt">
+<p class="num">Step 5 · AL5</p>
+<h3>Autonomous — the AI handles the task and alerts you</h3>
+<p class="bom">So the task gets done even when you forget.</p>
+<p>The routine combines AL3 and AL4. It creates the report, checks it, and writes an alert (ALERTA.txt) only if something goes wrong. The kit shows you the line that tells cron, your computer’s scheduler, to run the command every Monday at 7 a.m. You decide whether to install it.</p>
+<p class="analogia"><b>Like in everyday life:</b> a home alarm watches the door for you. It sounds only when there’s a problem.</p>
+<ul class="chips"><li>Pass · no alert</li><li>Fail · alert</li><li>In the terminal’s scheduler</li></ul>
+</div>
+</article>
+</div>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th>Step</th><th>Who does the work</th><th>What the AI needs</th><th>Where it lives</th></tr></thead>
+<tbody>
+<tr><th>AL1 Manual</th><td>you do everything by hand</td><td>nothing yet</td><td>your folder</td></tr>
+<tr><th>AL2 Assisted</th><td>you do it with help from the AI</td><td>a conversation and a saved prompt</td><td>chat</td></tr>
+<tr><th>AL3 With approval</th><td>the AI does the whole task, and you approve the result</td><td>a file with instructions and a command that runs the whole task</td><td>terminal</td></tr>
+<tr><th>AL4 Verification</th><td>the AI does the task, and you check the result</td><td>a checker that tells you whether the result passed</td><td>terminal</td></tr>
+<tr><th>AL5 Autonomous</th><td>the AI does the task and alerts you if something goes wrong</td><td>a schedule that runs the task automatically and a way to alert you</td><td>terminal</td></tr>
+</tbody>
+</table>
+</div>
+<p class="analogia"><b>Why the terminal?</b> AI tools like Claude Code and Codex work there for the same reason. The terminal gives them access to files, commands, tests, and a scheduler. Climbing the ladder takes you to the terminal. In chat, you can get as far as AL2. The steps come from the <a href="https://github.com/inematds/futuro2028" target="_blank" rel="noopener">Escada 2028</a> project.</p>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+<p class="kicker">Important questions</p>
+<h2>Three questions to ask before you adapt</h2>
+<div class="questao">
+<h3 class="q-tit"><span>1</span>Did Gates say my job would disappear in 2 years?</h3>
+<p class="sub">No. He said the job market could take a serious hit in as little as 2 to 3 years, with a transition lasting about 20 years. He gave no date for any job to disappear and called 20 years “a reasonably safe number.”</p>
+<div class="duas q-duas">
+<figure class="q-img"><img alt="Bill Gates speaks during his Decoder interview" height="428" loading="lazy" src="../assets/q-gates.jpg" width="760"/></figure>
+<div class="bloco">
+<h3>Where each idea came from</h3>
+<ul class="lista sim">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>What he said</strong><span>Serious effects on jobs in 2 to 3 years. About 20 years for the transition.</span></div></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>What he heard from others</strong><span>Some expect humanoid robots in 2 or 3 years. Others say about 8.</span></div></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>What we developed</strong><span>The AL1–AL5 ladder and the assessment. None of the numbers in the kit predict whether you’ll lose your job.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> Think of the weather forecast. “Heavy rain in the next few days” doesn’t tell you when it’ll rain on your street. It tells you it’s time to check your roof.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>2</span>What stays in your hands?</h3>
+<p class="sub">The assessment sets a safe limit for each type of task based on how much responsibility you should give the AI today.</p>
+<div class="duas q-duas">
+<figure class="q-img"><img alt="Professional kitchen counter with fresh vegetables and a pot" height="507" loading="lazy" src="../assets/q-cozinha.jpg" width="760"/></figure>
+<div class="bloco">
+<h3>The limit for each task</h3>
+<ul class="lista sim">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Working with people (AL2)</strong><span>The AI helps. You do the work.</span></div></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Physical work (AL3)</strong><span>The AI makes the plan. You approve it. Affordable humanoid robots aren’t here yet.</span></div></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Money, health, contracts, and customer data (AL4)</strong><span>The AI does the work. You check it.</span></div></li>
+</ul>
+<p class="medido">Gates suggested that people could choose to keep doing things like caring for children, cooking, making art, and playing sports, even if the AI could do them better.</p>
+</div>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> An airplane’s autopilot can fly most of the route. The pilot handles a difficult landing and decides whether to turn back.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>3</span>How do you prepare for the next 2 years and for the next 20?</h3>
+<p class="sub">Here’s how we’d prepare for the two timelines Gates described. Each calls for a different approach.</p>
+<div class="duas q-duas">
+<figure class="q-img"><img alt="Five steps with an open laptop on the top step" height="507" loading="lazy" src="../assets/q-degraus.jpg" width="760"/></figure>
+<div class="bloco">
+<h3>Two ways to prepare</h3>
+<ul class="lista sim">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Over the next 2 to 3 years</strong><span>Start now with tasks you do on a computer and can check. They’ll be the first to change. The assessment’s 90-day plan starts with them.</span></div></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Over the next 20 years or so</strong><span>Decide what you want to keep doing yourself and learn to operate the machines so you can work with them. That’s what moving up to AL5 is about.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> When spreadsheets came along, people who only did the math by hand fell behind. People who learned to build spreadsheets could do the work of three people.</p>
+</div>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+<p class="kicker">Before you install</p>
+<h2>What you need and what the kit can’t promise</h2>
+<p class="sub"><strong>Just want to see your task breakdown?</strong> Use the <a href="#raiox">task breakdown on this page</a>. You don’t need to install anything.</p>
+<div class="duas">
+<div class="bloco">
+<h3>What you need</h3>
+<ul class="lista sim">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>A computer with Python 3.</strong><span>The kit is written in Python. It usually comes with Linux and macOS. On Windows, your AI can install it if needed, with your permission. Tested on Linux with Python 3.12 on December 20, 2026.</span></div></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>An AI that works in the terminal to make setup easier.</strong><span>Claude Code and Codex can edit files and run commands on your computer. They always ask for permission first.</span></div></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>A list of your tasks for the week.</strong><span>Include the hours you spend on each task. The ready-to-use prompt helps you fill in the rest.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What the kit can’t promise</h3>
+<ul class="lista">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Saving your job.</strong><span>The kit ranks your tasks using Gates’s criteria and suggests a next step. You decide what to do.</span></div></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Giving you dates.</strong><span>The timelines come from estimates cited in the interview and may overlap.</span></div></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Predicting when robots will arrive.</strong><span>The wave of automation in the physical world is based on estimates from others that Gates cited. An “AL6” with humanoid robots is our own hypothesis.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+<p class="kicker">In practice</p>
+<h2>To get started, paste this prompt into your AI</h2>
+<ol class="tres">
+<li><p>Open Claude Code or Codex in a folder of your choice.</p></li>
+<li><p>Paste the prompt. The AI downloads the kit, explains the two timelines, and runs the task scan on the example.</p></li>
+<li><p>Share your tasks for the week. The AI builds your list, runs the task scan, and shows you your next step.</p></li>
+<li><p>Do the exercise for your next step. Take it one task and one step at a time.</p></li>
+</ol>
+<div class="pedido">
+<div class="pedido-barra">
+<p>This prompt is for the AI. All you need to do is copy it.</p>
+<button class="btn" id="copiar" type="button">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copy the prompt</span></button>
+</div>
+<pre id="pedidoTxt">Read the https://github.com/inematds/revolucao-2-20 repository (the README, PRAZOS.md, and the escada-terminal folder). Explain in plain English the two timelines Bill Gates gave in his Decoder interview (The Verge). Make it clear what Gates said himself, what he quoted from others, and how INEMA interprets it. Wait for my approval before installing or changing anything. Once I say yes, download the kit to a folder of my choice. Run the tests and show me that they passed. Then run the task scan on the example. Help me list my tasks for the week in the same format as exemplo/tarefas.csv using the prompt in escada-terminal/al2-pedido.md. Run the task scan on my list. For each task, explain its wave, my next step, and how far I can safely go. Finally, tell me which exercise on the ladder to do first and guide me through it, one step at a time.</pre>
+</div>
+<span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<p class="mut" style="margin-top:22px">Already use the terminal? Here are the four commands:</p>
+<pre class="term term-solo"><span class="pr">$</span> git clone https://github.com/inematds/revolucao-2-20 &amp;&amp; cd revolucao-2-20
+<span class="pr">$</span> python3 -m kit raiox exemplo/tarefas.csv
+<span class="pr">$</span> python3 -m kit escada --meu AL2
+<span class="pr">$</span> python3 -m unittest discover -s tests      # 26 tests</pre>
+<div class="cartoes3">
+<div class="bloco"><h3>Just want to see how it works without installing anything?</h3><p class="mut">Read about the two timelines and try the <a href="#raiox">task scan on this page</a>. It uses the same rules as the kit.</p></div>
+<div class="bloco"><h3>Where can I download it?</h3><p class="mut">The kit comes as a folder of text and Python files. No installer is needed. The repository is at <a href="https://github.com/inematds/revolucao-2-20" target="_blank" rel="noopener">github.com/inematds/revolucao-2-20</a>.</p></div>
+<div class="bloco"><h3>Are you technical?</h3><p class="mut">You’ll find the commands and files in the <a href="https://github.com/inematds/revolucao-2-20/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build the kit from scratch, see the <a href="https://github.com/inematds/revolucao-2-20/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+</div>
+</div></div></section>
+
+<section id="video" data-gv-secao hidden><div class="wrap">
+<p class="kicker">Videos</p>
+<h2>See the project in action</h2>
+
+<!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
+
+
+<!-- VIDEOS:FIM -->
+</div></section>
+
+<script>
+/* Raio-x no navegador: mesmas regras de kit/raiox.py. Os textos vêm do HTML (#rx-txt), para os 3 idiomas. */
+(function(){
+  var DEG = ['AL1','AL2','AL3','AL4','AL5'], ORDEM = {primeira:0, fisica:1, longa:2};
+  var TX = {};
+  [].forEach.call(document.querySelectorAll('#rx-txt [data-k]'), function(s){ TX[s.getAttribute('data-k')] = s.textContent; });
+  var corpo = document.getElementById('rx-linhas');
+  var dec = (document.documentElement.lang || 'pt').slice(0,2) === 'en' ? '.' : ',';
+  function num(x){ return String(Math.round(x*100)/100).replace('.', dec); }
+  function arred(x){ var f = Math.floor(x), d = x - f; if (Math.abs(d - 0.5) < 1e-9) return (f % 2 === 0) ? f : f + 1; return Math.round(x); }
+  function opcoes(sel, lista, val){ lista.forEach(function(v){ var o = document.createElement('option'); o.value = v; o.textContent = TX[v] || v; if (v === val) o.selected = true; sel.appendChild(o); }); }
+  function linha(t){
+    var tr = document.createElement('tr');
+    var td = function(el){ var c = document.createElement('td'); c.appendChild(el); tr.appendChild(c); return el; };
+    var nome = td(document.createElement('input')); nome.type = 'text'; nome.value = t.tarefa || ''; nome.placeholder = TX.nome; nome.setAttribute('aria-label', TX.nome); nome.className = 'rx-nome';
+    var h = td(document.createElement('input')); h.type = 'number'; h.min = '0'; h.step = '0.5'; h.value = (t.h === undefined ? '' : t.h); h.setAttribute('aria-label', TX.h); h.className = 'rx-num';
+    var onde = td(document.createElement('select')); opcoes(onde, ['tela','fisico','pessoa'], t.onde || 'tela');
+    var conf = td(document.createElement('select')); opcoes(conf, ['sim','parcial','nao'], t.conf || 'sim');
+    var deg = td(document.createElement('select')); opcoes(deg, DEG, t.deg || 'AL1');
+    var crit = td(document.createElement('select')); opcoes(crit, ['nao','sim'], t.crit || 'nao');
+    var rm = td(document.createElement('button')); rm.type = 'button'; rm.className = 'rx-rm'; rm.textContent = '×'; rm.setAttribute('aria-label', TX.remover);
+    rm.onclick = function(){ tr.parentNode.removeChild(tr); };
+    corpo.appendChild(tr);
+  }
+  function exemplo(){
+    corpo.innerHTML = '';
+    [].forEach.call(document.querySelectorAll('#rx-exemplo li'), function(li){
+      linha({tarefa: li.textContent.trim(), h: li.getAttribute('data-h'), onde: li.getAttribute('data-onde'), conf: li.getAttribute('data-conf'), deg: li.getAttribute('data-deg'), crit: li.getAttribute('data-crit')});
+    });
+  }
+  function ler(){
+    var out = [];
+    [].forEach.call(corpo.querySelectorAll('tr'), function(tr){
+      var i = tr.querySelectorAll('input'), s = tr.querySelectorAll('select');
+      var nome = i[0].value.trim(); if (!nome) return;
+      var h = parseFloat(String(i[1].value).replace(',', '.')); if (!(h >= 0)) h = 0;
+      out.push({tarefa: nome, horas: h, onde: s[0].value, conferivel: s[1].value, degrau: s[2].value, critica: s[3].value === 'sim'});
+    });
+    return out;
+  }
+  function onda(t){ if (t.onde === 'fisico') return 'fisica'; if (t.onde === 'pessoa') return 'longa'; return (t.conferivel === 'sim' || t.conferivel === 'parcial') ? 'primeira' : 'longa'; }
+  function teto(t){ if (t.onde === 'pessoa') return 'AL2'; if (t.onde === 'fisico') return 'AL3'; return t.critica ? 'AL4' : 'AL5'; }
+  function proximo(t){ var i = DEG.indexOf(t.degrau), lim = DEG.indexOf(teto(t)); return i >= lim ? null : DEG[i + 1]; }
+  function analisar(ts){
+    var r = ts.map(function(t, k){ var o = {}; for (var c in t) o[c] = t[c]; o.onda = onda(t); o.proximo = proximo(t); o.teto = teto(t); o.k = k; return o; });
+    r.sort(function(a, b){ return (ORDEM[a.onda] - ORDEM[b.onda]) || (b.horas - a.horas) || (a.k - b.k); });
+    return r;
+  }
+  function resumo(r){
+    var tot = 0, por = {primeira:0, fisica:0, longa:0}, man = 0;
+    r.forEach(function(x){ tot += x.horas; por[x.onda] += x.horas; if (x.onda === 'primeira' && (x.degrau === 'AL1' || x.degrau === 'AL2')) man += x.horas; });
+    var pct = {}; for (var k in por) pct[k] = tot ? arred(100 * por[k] / tot) : 0;
+    return {total: tot, horas: por, pct: pct, manual: man};
+  }
+  function plano(r){
+    var a = r.filter(function(x){ return x.onda === 'primeira' && x.proximo; }).map(function(x, k){ x.k2 = k; return x; });
+    a.sort(function(x, y){ return (y.horas - x.horas) || (x.k2 - y.k2); });
+    return a.slice(0, 3);
+  }
+  function el(tag, txt, cls){ var e = document.createElement(tag); e.textContent = txt; if (cls) e.className = cls; return e; }
+  function rodar(){
+    var ts = ler(), saida = document.getElementById('rx-saida');
+    if (!ts.length){ saida.setAttribute('data-vazio', TX.semtarefa); saida.classList.add('vazio'); return; }
+    saida.classList.remove('vazio');
+    var r = analisar(ts), s = resumo(r);
+    [].forEach.call(document.querySelectorAll('.rx-onda'), function(b){
+      var k = b.getAttribute('data-onda');
+      b.querySelector('.rx-trilho i').style.width = s.pct[k] + '%';
+      b.querySelector('.rx-h').textContent = num(s.horas[k]) + ' ' + TX.h + ' (' + s.pct[k] + '%)';
+    });
+    document.getElementById('rx-man').textContent = num(s.manual) + ' ' + TX.h;
+    var tb = document.getElementById('rx-res'); tb.innerHTML = '';
+    r.forEach(function(x){
+      var tr = document.createElement('tr');
+      [x.tarefa, num(x.horas), TX[x.onda], x.degrau, x.proximo || '—', x.teto].forEach(function(v, i){ tr.appendChild(el(i ? 'td' : 'th', v)); });
+      tr.className = 'o-' + x.onda; tb.appendChild(tr);
+    });
+    var ol = document.getElementById('rx-plano'); ol.innerHTML = '';
+    var p = plano(r);
+    if (!p.length) ol.appendChild(el('li', TX.nenhum, 'nada'));
+    p.forEach(function(x){ var li = document.createElement('li'); li.appendChild(el('strong', x.tarefa)); li.appendChild(document.createTextNode(' — ' + x.degrau + ' → ' + x.proximo + ': ' + TX['p' + x.proximo] + '.')); ol.appendChild(li); });
+  }
+  document.getElementById('rx-ir').onclick = rodar;
+  document.getElementById('rx-mais').onclick = function(){ linha({}); var n = corpo.querySelectorAll('.rx-nome'); n[n.length - 1].focus(); };
+  document.getElementById('rx-ex').onclick = function(){ exemplo(); rodar(); };
+  exemplo(); rodar();
+  window.raioxINEMA = {analisar: analisar, resumo: resumo, plano: plano};
+})();
+</script>
+
+
+
+<section id="prova"><div class="wrap">
+<p class="kicker">Measured</p>
+<h2>Verified with the kit and the interview</h2>
+<div class="numeros">
+<div class="numero"><b>2 to 3</b><span> years until we start seeing major downsides, according to Gates. Decoder / The Verge.</span></div>
+<div class="numero"><b>About 20</b><span> years for the transition. Gates calls this “a reasonably safe number.” Decoder / The Verge.</span></div>
+<div class="numero"><b>16 hr</b><span> of the example store’s 39-hour workweek fall in the first wave, 11 hr in the physical wave, and 12 hr in the long transition. Kit breakdown, December 20, 2026.</span></div>
+<div class="numero"><b>26</b><span> automated kit tests passed on December 20, 2026. They cover waves, caps, input errors, the checker, the schedule, and the AL5 routine.</span></div>
+</div>
+<p class="sub fonte">Bill Gates spoke with Nilay Patel on Decoder / The Verge. The kit’s PRAZOS.md file has the exact quotes. The breakdown on this page uses the kit’s rules and gets the same result for the example.</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+<p class="kicker">Questions</p>
+<h2>Questions before you get started</h2>
+<div class="faq">
+<details><summary>Do I need to know how to code?</summary><p>No. The task scan runs right on this page. With the kit, you just enter ready-made commands (or ask your AI to enter them) and read the results.</p></details>
+<details><summary>Does it cost anything?</summary><p>The kit is free and open. If you run it with Claude Code or Codex, it uses your existing subscription.</p></details>
+<details><summary>Are my tasks sent anywhere?</summary><p>No. The task scan runs in your browser and sends nothing. The kit runs on your computer.</p></details>
+<details><summary>Does this predict when I’ll lose my job?</summary><p>No. The kit uses Gates’s rule to rank your tasks. Tasks with results that are easy to check change first. It also uses his estimated timelines. You decide what to do next.</p></details>
+<details><summary>Where do the AL1–AL5 levels come from?</summary><p>They come from INEMA’s Escada 2028 project. Gates doesn’t use these levels. The idea of an AL6 that combines AI and humanoid robots is our own hypothesis.</p></details>
+<details><summary>What is the terminal?</summary><p>It’s a text window where you type commands for your computer. Every computer has one. On Windows, it’s PowerShell. On Mac and Linux, it’s Terminal. AI tools that can work on their own, like Claude Code and Codex, run there.</p></details>
+</div>
+</div></div></section>
+
+<section class="fecho"><div class="wrap">
+<h2>Which of your tasks will change first?</h2>
+<p>The Revolution 2·20 kit is free to use online at inema.club. Take the assessment today and move up one step this week.</p>
+<div class="cta"><a class="btn" href="#comecar">Copy the prompt and get started</a><a class="btn ghost" href="#raiox">Take the assessment</a></div>
+<p class="tresv"><a href="https://github.com/inematds/revolucao-2-20/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Build from scratch (playbook)</a><a href="https://github.com/inematds/revolucao-2-20" target="_blank" rel="noopener">The kit on GitHub</a><a href="https://github.com/inematds/futuro2028" target="_blank" rel="noopener">Escada 2028</a><a href="https://inematds.github.io/liberdade-de-criar/guia/en/" target="_blank" rel="noopener">Related project · Liberdade de criar</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <span>Revolution 2·20 · an INEMA kit</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/revolucao-2-20" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Light theme</button>
+</div></footer>
+<script>
+var T={"temaClaro": "Light theme", "temaEscuro": "Dark theme", "copiado": "Copied", "avisoCopiado": "Prompt copied.", "selecione": "Select the text and copy", "pausar": "Pause", "repetir": "Replay"};
+(function(){
+  var K='revolucao-2-20-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>
