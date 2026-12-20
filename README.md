@@ -64,11 +64,11 @@ python3 -m unittest discover -s tests      # 26 testes
   (dinheiro, saúde, contrato, dado de cliente) no AL4.
 
 Os prazos são estimativas citadas na entrevista, não datas. Os níveis AL são da escada do
-[Escada 2028](https://github.com/linnoff88-dev/futuro2028); um AL6 com humanoides é hipótese nossa, não de Gates.
+[Escada 2028](https://github.com/linnoff88-dev/arckhe-futuro2028); um AL6 com humanoides é hipótese nossa, não de Gates.
 
 ## Fonte
 
 Bill Gates em conversa com Nilay Patel no Decoder, do The Verge. Veja também o projeto
-irmão [liberdade-de-criar](https://github.com/linnoff88-dev/liberdade-de-criar).
+irmão [liberdade-de-criar](https://github.com/linnoff88-dev/arckhe-liberdade-de-criar).
 
 Projetos e cursos gratuitos: https://arckhe
