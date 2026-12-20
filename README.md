@@ -1,6 +1,8 @@
 # revolucao-2-20
 
-**🇧🇷 Português · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+[![Revolução 2·20 — os prazos de Bill Gates e o que muda primeiro no seu trabalho](guia/assets/banner.jpg)](https://inematds.github.io/revolucao-2-20/guia/)
+
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## O que é
 
@@ -13,7 +15,11 @@ Não precisa programar: você roda comandos prontos com Python 3 e lê o resulta
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/revolucao-2-20/guia/**
+Guia completo (landing + passo a passo, com o raio-x que roda no navegador): **https://inematds.github.io/revolucao-2-20/guia/**
+
+## 🛠️ Construir do zero
+
+Da pasta vazia ao kit funcionando, passo a passo, com os prompts para o Claude Code ou o Codex: **[PLAYBOOK.md](PLAYBOOK.md)**.
 
 ## O que tem dentro
 
