@@ -51,7 +51,7 @@ De una carpeta vacía a un kit que funciona, paso a paso, con instrucciones para
 git clone https://github.com/inematds/revolucao-2-20 && cd revolucao-2-20
 python3 -m kit raiox exemplo/tarefas.csv
 python3 -m kit escada --meu AL2
-python3 -m unittest discover -s tests      # 26 testes
+python3 -m unittest discover -s tests      # 26 pruebas
 ```
 
 ## Cómo se clasifican las tareas

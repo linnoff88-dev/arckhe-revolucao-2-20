@@ -48,7 +48,7 @@ Start with an empty folder and build a working kit step by step, with prompts fo
 git clone https://github.com/inematds/revolucao-2-20 && cd revolucao-2-20
 python3 -m kit raiox exemplo/tarefas.csv
 python3 -m kit escada --meu AL2
-python3 -m unittest discover -s tests      # 26 testes
+python3 -m unittest discover -s tests      # 26 tests
 ```
 
 ## How the task assessment works
