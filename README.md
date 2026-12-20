@@ -71,4 +71,4 @@ Os prazos são estimativas citadas na entrevista, não datas. Os níveis AL são
 Bill Gates em conversa com Nilay Patel no Decoder, do The Verge. Veja também o projeto
 irmão [liberdade-de-criar](https://github.com/linnoff88-dev/arckhe-liberdade-de-criar).
 
-Projetos e cursos gratuitos: https://arckhe
+Projetos e cursos gratuitos: https://github.com/linnoff88-dev/arckhe-revolucao-2-20
