@@ -355,6 +355,7 @@
 .rx-res-wrap tbody th{white-space:normal}
 .rx-plano{margin:0;padding-left:1.3em;display:grid;gap:8px}
 .q-duas .q-img img{aspect-ratio:3/2}
+.q-duas .q-img{display:flex;flex-direction:column;align-self:start}
 @media (max-width:900px){.tres-col{grid-template-columns:1fr}.rx-onda{grid-template-columns:1fr;gap:6px}.rx-h{text-align:left}}
 @media (max-width:480px){.bar{grid-template-columns:90px minmax(0,1fr) 70px}.regras{grid-template-columns:1fr}.semana-l{grid-template-columns:1fr}.rx{padding:12px}}
 </style>
@@ -368,7 +369,7 @@
     <span class="sep" aria-hidden="true">-</span>
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
-  <nav class="menu" aria-label="Sections"><a href="#prazos">The timelines</a><a href="#raiox">Task assessment</a><a href="#jeitos">The ladder</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a></nav>
+  <nav class="menu" aria-label="Sections"><a href="#prazos">The timelines</a><a href="#raiox">X-ray</a><a href="#jeitos">The ladder</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a></nav>
   <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
 </div></div>
 
@@ -384,11 +385,11 @@
 <div class="h-bot">
 <div class="cta">
 <a class="btn" href="#comecar">Copy the prompt and get started</a>
-<a class="btn ghost" href="#raiox">Run the task check now</a>
+<a class="btn ghost" href="#raiox">Run the X-ray now</a>
 </div>
 <ul class="fatos">
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>It’s free. The task check runs right on this page and sends nothing.</span></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>We quote Gates and link to the source. We share our own take separately.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>It’s free. The X-ray runs right on this page and sends nothing.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>We quote Gates and name the source. We share our own take separately.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>In the store example, tasks that could change first account for 16 of the 39 hours in the workweek.</span></li>
 </ul>
 </div>
@@ -402,10 +403,10 @@
 <p class="frase"><strong>You want to know what will change first in your work and what you can do before it happens.</strong> This free kit gives you three things:</p>
 <ul class="tres-j">
 <li>Gates’s two timelines, with a clear breakdown of what he said, what he quoted from others, and how we interpret it;</li>
-<li>a task assessment that shows which wave each task is in, the next step, the highest safe level of autonomy, and a 90-day plan;</li>
+<li>an X-ray of your tasks that shows which wave each task is in, the next step, the highest safe level of autonomy, and a 90-day plan;</li>
 <li>five short exercises, one for each step on the ladder, from running your first command to setting up a routine that runs on its own.</li>
 </ul>
-<p class="mut">You don’t need to know how to code. The task assessment runs on this page. The full kit runs on your computer with Python 3.</p>
+<p class="mut">You don’t need to know how to code. The X-ray runs on this page. The full kit runs on your computer with Python 3.</p>
 <h2 style="margin-top:44px">What is the AL1–AL5 ladder?</h2>
 <p class="sub">INEMA’s Escada 2028 project defines five levels of AI autonomy. At AL1, you do everything by hand. At AL2, the AI helps and you decide. At AL3, the AI does the whole task and you approve the result. At AL4, you just check the result. At AL5, the AI handles the task and only alerts you if something goes wrong. Starting at AL3, you work in the terminal, a text window where you type commands for your computer.</p>
 <p class="analogia"><b>Like in everyday life:</b> learning to drive. First, you watch (AL1). Then you drive with an instructor beside you (AL2). Next, you drive and the instructor signs off (AL3). After that, the instructor just checks your route (AL4). At AL5, the car drives itself and alerts you if it needs you.</p>
@@ -440,7 +441,7 @@
 </table>
 </div>
 <h3 class="h3-sec">Gates’s rule of thumb: Tasks with results you can check change first</h3>
-<p class="sub">When you can measure how good a result is, the machine can learn from that feedback and improve sooner. Tasks with results that are hard to measure may change in different ways. The assessment uses this rule to rank your tasks.</p>
+<p class="sub">When you can measure how good a result is, the machine can learn from that feedback and improve sooner. Tasks with results that are hard to measure may change in different ways. The X-ray uses this rule to rank your tasks.</p>
 <div class="duas">
 <div class="bloco"><h3>Easy to measure</h3>
 <ul class="lista sim">
@@ -463,11 +464,11 @@
 <article class="pub"><img alt="Laptop on an office desk with a spreadsheet and email on the screen" class="quem-img" height="507" loading="lazy" src="../assets/quem-tela.jpg" width="760"/>
 <h3>You spend hours in front of a screen</h3>
 <p>Client emails, reports, spreadsheets, scheduling. This work is easy to check, so it’s the first to change.</p>
-<p class="usa"><b>Use:</b> the assessment and the ladder up to AL5</p></article>
+<p class="usa"><b>Use:</b> the X-ray and the ladder up to AL5</p></article>
 <article class="pub"><img alt="Stockroom shelf with boxes and a cart holding an order ready for delivery" class="quem-img" height="507" loading="lazy" src="../assets/quem-fisico.jpg" width="760"/>
 <h3>You spend part of your day working with your hands</h3>
 <p>Stocking shelves, making deliveries, working construction, cooking. That takes affordable humanoid robots, and they aren’t here yet. The AI can make a plan for you to approve.</p>
-<p class="usa"><b>Use:</b> the assessment and the AL3 limit</p></article>
+<p class="usa"><b>Use:</b> the X-ray and the AL3 limit</p></article>
 <article class="pub"><img alt="Unattended counter in a small shop with coffee cups and a card reader" class="quem-img" height="507" loading="lazy" src="../assets/quem-pessoas.jpg" width="760"/>
 <h3>You help and care for people</h3>
 <p>Helping people who walk in, training your team, caring for others. The results are hard to measure. The AI can help, but you do the work.</p>
@@ -480,16 +481,16 @@
 <hr class="risco"/>
 <p class="kicker">How it works</p>
 <h2>Find the next level for the work you do in 4 steps</h2>
-<p class="sub">You do steps 1 and 4. The assessment handles the two in between in less than a second.</p>
+<p class="sub">You do steps 1 and 4. The X-ray handles the two in between in less than a second.</p>
 <div class="passos">
 <article class="passo">
 <header><span class="n">1</span><h3>You list your weekly tasks</h3></header>
 <div class="quem"><span class="tag">You</span><p>List each task and how many hours a week it takes. Say whether you do it on a screen, by hand, or with people. Note whether you can check the result, what level you're at, and whether the task is critical (money, health, contracts, or customer data).</p></div>
 <div class="quem"><span class="tag ia">The AI</span><p>If you're unsure how to classify a task, use the ready-to-use prompt in the kit to have the AI help you fill out the list.</p></div>
-<p class="porque"><span>Why</span> The assessment looks at what you actually do each week. A list of “jobs that will disappear” only tells you about job titles.</p>
+<p class="porque"><span>Why</span> The X-ray looks at what you actually do each week. A list of “jobs that will disappear” only tells you about job titles.</p>
 </article>
 <article class="passo">
-<header><span class="n">2</span><h3>The assessment sorts tasks into waves</h3></header>
+<header><span class="n">2</span><h3>The X-ray sorts tasks into waves</h3></header>
 <div class="quem"><span class="tag prog">The program</span><p>Screen-based tasks with results you can check go in the first wave (2 to 3 years). Hands-on tasks go in the physical wave, when humanoid robots become affordable. Tasks that are hard to measure or depend on relationships go in the longer transition (up to about 20 years).</p></div>
 <p class="porque"><span>Why</span> Gates used this rule: machines learn faster when you can measure the result.</p>
 </article>
@@ -508,7 +509,7 @@
 </div></section>
 
 <section id="raiox"><div class="wrap">
-<p class="kicker">Task review</p>
+<p class="kicker">X-ray</p>
 <h2>See which of your tasks could change</h2>
 <p class="sub">The list shows a typical week at a fictional small store. Replace the examples with your own tasks and click “Run the check”. Everything runs in your browser, so your data stays there.</p>
 <div class="rx" id="rx">
@@ -566,7 +567,7 @@
 <li data-h="2" data-onde="pessoa" data-conf="nao" data-deg="AL1" data-crit="nao">Train a new team member</li>
 </ul>
 </div>
-<p class="analogia"><b>How to read your results</b> The wave shows when a task is likely to change. The highest safe level shows how much of the task you can safely hand over to the AI. Tasks that involve interacting with people stop at AL2. Physical work stops at AL3, and high-stakes tasks stop at AL4. Other tasks can go up to AL5. The task review uses rough estimates from the interview to sort your tasks by when they might change.</p>
+<p class="analogia"><b>How to read your results</b> The wave shows when a task is likely to change. The highest safe level shows how much of the task you can safely hand over to the AI. Tasks that involve interacting with people stop at AL2. Physical work stops at AL3, and high-stakes tasks stop at AL4. Other tasks can go up to AL5. The X-ray uses rough estimates from the interview to sort your tasks by when they might change.</p>
 </div></section>
 
 <section id="jeitos"><div class="wrap">
@@ -611,7 +612,7 @@
 <p class="num">Step 2 · AL2</p>
 <h3>Assisted — the AI helps, you decide</h3>
 <p class="bom">So you can reuse the same prompt every week.</p>
-<p>The kit comes with a ready-to-use prompt. Paste it into your AI chat (ChatGPT, Claude, or Gemini) along with your tasks. The AI returns the list in the format the assessment needs. Save the response as minhas-tarefas.csv. The prompt is now in a file you can reuse next week.</p>
+<p>The kit comes with a ready-to-use prompt. Paste it into your AI chat (ChatGPT, Claude, or Gemini) along with your tasks. The AI returns the list in the format the X-ray needs. Save the response as minhas-tarefas.csv. The prompt is now in a file you can reuse next week.</p>
 <p class="analogia"><b>Like in everyday life:</b> you write the recipe in a notebook so you can look it up every time you cook.</p>
 <ul class="chips"><li>Saved prompt</li><li>In chat</li></ul>
 </div>
@@ -645,7 +646,7 @@
 <p data-at="1"><span class="pr">$</span> python3 -m kit conferir relatorio.md</p>
 </div>
 <ul class="regras">
-<li data-at="2">✓ assessment marker</li><li data-at="2">✓ hours for each wave</li><li data-at="3">✓ table with each task</li><li data-at="3">✓ 90-day plan</li><li data-at="4">✓ “these are estimates” note</li>
+<li data-at="2">✓ X-ray marker</li><li data-at="2">✓ hours for each wave</li><li data-at="3">✓ table with each task</li><li data-at="3">✓ 90-day plan</li><li data-at="4">✓ “these are estimates” note</li>
 </ul>
 <div class="term">
 <p class="out ok" data-at="5">APROVADO: o relatório passou nas 5 regras. Você não precisa reler tudo.</p>
@@ -709,13 +710,13 @@
 <h3 class="q-tit"><span>1</span>Did Gates say my job would disappear in 2 years?</h3>
 <p class="sub">No. He said the job market could take a serious hit in as little as 2 to 3 years, with a transition lasting about 20 years. He gave no date for any job to disappear and called 20 years “a reasonably safe number.”</p>
 <div class="duas q-duas">
-<figure class="q-img"><img alt="Bill Gates speaks during his Decoder interview" height="428" loading="lazy" src="../assets/q-gates.jpg" width="760"/></figure>
+<figure class="q-img"><img alt="Bill Gates speaks during his Decoder interview" height="428" loading="lazy" src="../assets/q-gates.jpg" width="760"/><figcaption class="credito">Bill Gates · Decoder / The Verge</figcaption></figure>
 <div class="bloco">
 <h3>Where each idea came from</h3>
 <ul class="lista sim">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>What he said</strong><span>Serious effects on jobs in 2 to 3 years. About 20 years for the transition.</span></div></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>What he heard from others</strong><span>Some expect humanoid robots in 2 or 3 years. Others say about 8.</span></div></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>What we developed</strong><span>The AL1–AL5 ladder and the assessment. None of the numbers in the kit predict whether you’ll lose your job.</span></div></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>What we developed</strong><span>The AL1–AL5 ladder and the X-ray. None of the numbers in the kit predict whether you’ll lose your job.</span></div></li>
 </ul>
 </div>
 </div>
@@ -723,7 +724,7 @@
 </div>
 <div class="questao">
 <h3 class="q-tit"><span>2</span>What stays in your hands?</h3>
-<p class="sub">The assessment sets a safe limit for each type of task based on how much responsibility you should give the AI today.</p>
+<p class="sub">The X-ray sets a safe limit for each type of task based on how much responsibility you should give the AI today.</p>
 <div class="duas q-duas">
 <figure class="q-img"><img alt="Professional kitchen counter with fresh vegetables and a pot" height="507" loading="lazy" src="../assets/q-cozinha.jpg" width="760"/></figure>
 <div class="bloco">
@@ -746,7 +747,7 @@
 <div class="bloco">
 <h3>Two ways to prepare</h3>
 <ul class="lista sim">
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Over the next 2 to 3 years</strong><span>Start now with tasks you do on a computer and can check. They’ll be the first to change. The assessment’s 90-day plan starts with them.</span></div></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Over the next 2 to 3 years</strong><span>Start now with tasks you do on a computer and can check. They’ll be the first to change. The X-ray’s 90-day plan starts with them.</span></div></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Over the next 20 years or so</strong><span>Decide what you want to keep doing yourself and learn to operate the machines so you can work with them. That’s what moving up to AL5 is about.</span></div></li>
 </ul>
 </div>
@@ -758,7 +759,7 @@
 <section id="precisa"><div class="wrap">
 <p class="kicker">Before you install</p>
 <h2>What you need and what the kit can’t promise</h2>
-<p class="sub"><strong>Just want to see your task breakdown?</strong> Use the <a href="#raiox">task breakdown on this page</a>. You don’t need to install anything.</p>
+<p class="sub"><strong>Just want to see your X-ray?</strong> Use the <a href="#raiox">X-ray on this page</a>. You don’t need to install anything.</p>
 <div class="duas">
 <div class="bloco">
 <h3>What you need</h3>
@@ -805,7 +806,7 @@
 <div class="cartoes3">
 <div class="bloco"><h3>Just want to see how it works without installing anything?</h3><p class="mut">Read about the two timelines and try the <a href="#raiox">task scan on this page</a>. It uses the same rules as the kit.</p></div>
 <div class="bloco"><h3>Where can I download it?</h3><p class="mut">The kit comes as a folder of text and Python files. No installer is needed. The repository is at <a href="https://github.com/inematds/revolucao-2-20" target="_blank" rel="noopener">github.com/inematds/revolucao-2-20</a>.</p></div>
-<div class="bloco"><h3>Are you technical?</h3><p class="mut">You’ll find the commands and files in the <a href="https://github.com/inematds/revolucao-2-20/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build the kit from scratch, see the <a href="https://github.com/inematds/revolucao-2-20/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+<div class="bloco"><h3>Are you technical?</h3><p class="mut">You’ll find the commands and files in the <a href="https://github.com/inematds/revolucao-2-20/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build the kit from scratch, see the <a href="https://github.com/inematds/revolucao-2-20/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a> (in Portuguese).</p></div>
 </div>
 </div></div></section>
 
@@ -939,9 +940,9 @@
 
 <section class="fecho"><div class="wrap">
 <h2>Which of your tasks will change first?</h2>
-<p>The Revolution 2·20 kit is free to use online at inema.club. Take the assessment today and move up one step this week.</p>
-<div class="cta"><a class="btn" href="#comecar">Copy the prompt and get started</a><a class="btn ghost" href="#raiox">Take the assessment</a></div>
-<p class="tresv"><a href="https://github.com/inematds/revolucao-2-20/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Build from scratch (playbook)</a><a href="https://github.com/inematds/revolucao-2-20" target="_blank" rel="noopener">The kit on GitHub</a><a href="https://github.com/inematds/futuro2028" target="_blank" rel="noopener">Escada 2028</a><a href="https://inematds.github.io/liberdade-de-criar/guia/en/" target="_blank" rel="noopener">Related project · Liberdade de criar</a></p>
+<p>The Revolution 2·20 kit is free to use online at inema.club. Run the X-ray today and move up one step this week.</p>
+<div class="cta"><a class="btn" href="#comecar">Copy the prompt and get started</a><a class="btn ghost" href="#raiox">Run the X-ray</a></div>
+<p class="tresv"><a href="https://github.com/inematds/revolucao-2-20/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Build from scratch (playbook)</a> (in Portuguese)<a href="https://github.com/inematds/revolucao-2-20" target="_blank" rel="noopener">The kit on GitHub</a><a href="https://github.com/inematds/futuro2028" target="_blank" rel="noopener">Escada 2028</a><a href="https://inematds.github.io/liberdade-de-criar/guia/en/" target="_blank" rel="noopener">Related project · Liberdade de criar</a></p>
 </div></section>
 
 </main>
